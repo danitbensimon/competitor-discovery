@@ -130,5 +130,11 @@
     "name": "apollo",
     "domain": "apollo.io",
     "count": 91
+  },
+  {
+    "slug": "scytale",
+    "name": "scytale",
+    "domain": "scytale.ai",
+    "count": 60
   }
 ]

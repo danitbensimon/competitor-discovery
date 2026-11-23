@@ -1,0 +1,491 @@
+{
+  "competitor": {
+    "name": "Scytale",
+    "slug": "scytale",
+    "domain": "scytale.ai"
+  },
+  "companies": [
+    {
+      "name": "Deel",
+      "domain": "deel.com",
+      "grade": "A",
+      "evidence": "Our SOC 2 audit preparation was smooth sailing. Scytale streamlined the process by providing expert-driven technology. — Yaron Lavi, CTO, Deel",
+      "source_url": "https://scytale.ai/customers/deel/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Pixellot",
+      "domain": "pixellot.tv",
+      "grade": "A",
+      "evidence": "Scytale's automation technology is a SOC 2 life-saver! — Eran Gutman, AVP IT and Cyber Security, Pixellot",
+      "source_url": "https://scytale.ai/customers/pixellot/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "PwC Israel",
+      "domain": "pwc.com",
+      "grade": "A",
+      "evidence": "Transforming ITGC audits for PwC with Scytale. — featuring Lior Mistriel, Partner, PwC",
+      "source_url": "https://scytale.ai/customers/transforming-itgc-audits-for-pwc/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Skyhawk Security",
+      "domain": "skyhawk.security",
+      "grade": "A",
+      "evidence": "Scytale helped us achieve our own SOC 2 certification, and through that experience, we discovered a powerful opportunity to team up. — Chen Burshan, CEO, Skyhawk Security",
+      "source_url": "https://skyhawk.security/news/skyhawk-security-scytale-partner-streamline-soc2-compliance/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "VAT IT",
+      "domain": "vatit.com",
+      "grade": "A",
+      "evidence": "Streamlining global audit processes for VAT IT with Scytale. — VAT IT case study",
+      "source_url": "https://scytale.ai/customers/streamlining-global-audit-processes-for-vat-it/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "vSure",
+      "domain": "vsure.com.au",
+      "grade": "A",
+      "evidence": "2 weeks before our stage 2 audit we decided to partner with Scytale and it was the best decision we could have made. — Matt Paff, Managing Director",
+      "source_url": "https://scytale.ai/customers/vsure/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "21 Analytics",
+      "domain": "21analytics.ch",
+      "grade": "B",
+      "evidence": "With Scytale, documenting and continuously maintaining the processes and policies behind our ISO 27001 compliance has been incredibly simple. — Lucas Betschart, COO, 21 Analytics",
+      "source_url": "https://scytale.ai/customers/how-21-analytics-maintains-iso-27001-compliance-to-unlock-new-opportunities/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "2X Solutions",
+      "domain": "2xsolutions.ai",
+      "grade": "B",
+      "evidence": "Before Scytale, compliance felt like rounding up cats. Today, it is structured, fully visible, and under control. We've reduced internal compliance effort by 83%. — Kevin DeMeritt, CEO",
+      "source_url": "https://scytale.ai/customers/2x-solutions-eliminated-compliance-bottlenecks-with-scytale/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Aggua",
+      "domain": "aggua.io",
+      "grade": "B",
+      "evidence": "Scytale's compliance automation and dedicated team made our SOC 2 journey a very quick and simple one! — Avi Greenwald, CTO & Co-Founder, Aggua",
+      "source_url": "https://scytale.ai/customers/aggua/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Agora",
+      "domain": "agora.io",
+      "grade": "B",
+      "evidence": "What could have been an exhausting process was made SO easy with their support! — Eden Fogel, Director of Legal & Operations, Agora",
+      "source_url": "https://scytale.ai/customers/agora/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Arx Compliance",
+      "domain": "arxcompliance.com",
+      "grade": "B",
+      "evidence": "We looked at different options, and Scytale was the most sophisticated solution for us. What really stood out was the hands-on contribution from the team. — Olav Akrawi, CEO, Arx Compliance",
+      "source_url": "https://scytale.ai/customers/how-arx-compliance-achieved-iso-27001-compliance/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "AstrisNexus",
+      "domain": "astrisnexus.com",
+      "grade": "B",
+      "evidence": "I didn't have time to figure out ISO 27001 on my own. Scytale handled everything. They told us exactly what to do, and we were certified within 4 months. — Bastiaan Peters, Founder & CEO",
+      "source_url": "https://scytale.ai/customers/astrisnexus-iso-27001-cs/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Auditty",
+      "domain": "auditty.ai",
+      "grade": "B",
+      "evidence": "After struggling with a different compliance platform, we switched to Scytale and finally felt like we had the right partner to guide us through SOC 2. — Amir Mehler, Co-Founder & CTO, Auditty",
+      "source_url": "https://scytale.ai/customers/why-auditty-switched-to-scytale-for-a-faster-easier-way-to-soc-2-compliance/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "AXS Guard",
+      "domain": "axsguard.com",
+      "grade": "B",
+      "evidence": "It looks like Scytale works 24/7. — Alex Ongena, CEO & Managing Director, AXS Guard",
+      "source_url": "https://scytale.ai/customers/belgian-company-axs-guard-leans-on-iso-27001-and-scytale-to-tackle-nis2/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Berlitz",
+      "domain": "berlitz.com",
+      "grade": "B",
+      "evidence": "We considered other options, but Scytale's combination of technology and personalized support was unmatched. — Daniel Schlegel, Global CIO, Berlitz",
+      "source_url": "https://scytale.ai/customers/berlitz/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Byner",
+      "domain": "byner.com",
+      "grade": "B",
+      "evidence": "We're closing deals faster and attracting bigger clients with our ISO 27001 certification. Plus, our whole team is more security-aware now thanks to Scytale! — Martijn Brandse, CTO & Co-Founder",
+      "source_url": "https://scytale.ai/customers/byner/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Entro Security",
+      "domain": "entro.security",
+      "grade": "B",
+      "evidence": "Scytale's offer is unique and we couldn't match it anywhere else. — Entro Security",
+      "source_url": "https://scytale.ai/customers/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Flow Security",
+      "domain": "flowsecurity.com",
+      "grade": "B",
+      "evidence": "It felt as if Scytale's compliance expert team were part of the Flow team! Their platform makes security compliance effortless and uncomplicated. — Ella Shadmi, Operations Manager, Flow Security",
+      "source_url": "https://scytale.ai/customers/flow-security/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Guesty",
+      "domain": "guesty.com",
+      "grade": "B",
+      "evidence": "We're a 1,000-person company with just 3 people in compliance, and Scytale helped us operate like we had an entire compliance department behind us. — Ben Sand, VP Operations & Compliance, Guesty",
+      "source_url": "https://scytale.ai/customers/guesty/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "GYTPOL",
+      "domain": "gytpol.com",
+      "grade": "B",
+      "evidence": "We couldn't have undergone our SOC 2 audit without Scytale. Their team and smart automation made the process simple and timesaving. — Tal Kollender, CEO, GYTPOL",
+      "source_url": "https://scytale.ai/customers/gytpol/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "ICL Group",
+      "domain": "icl-group.com",
+      "grade": "B",
+      "evidence": "Scytale's platform not only helped us automate SOX ITGC controls, but it also brought about higher efficiency and greater transparency. — Oleg Vaserman, Global SOX IT Manager, ICL Group",
+      "source_url": "https://scytale.ai/customers/icl-group-case-study/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Investum",
+      "domain": "investum.com.au",
+      "grade": "B",
+      "evidence": "Scytale is the best security compliance solution, automating the lengthy ISO 27001 processes and centralizing our entire project in a single source of truth. — Regis Gapaillard, Director, Investum",
+      "source_url": "https://scytale.ai/customers/investum/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Jobix.AI",
+      "domain": "jobix.ai",
+      "grade": "B",
+      "evidence": "Scytale took us from not knowing where to start to confidently answering nearly 300 security questions from a major bank. — Ashley Jaffe, COO, Jobix.AI",
+      "source_url": "https://scytale.ai/customers/jobix-ai-builds-a-soc-2-foundation-that-stands-up-to-bank-grade-due-diligence/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "KOR Financial",
+      "domain": "korfinancial.com",
+      "grade": "B",
+      "evidence": "Scytale understands startups. They provide the kind of hands-on support and mutual respect that's hard to find elsewhere. — Wouter Sliedrecht, President, KOR Financial",
+      "source_url": "https://scytale.ai/customers/kor/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Leen",
+      "domain": "leen.dev",
+      "grade": "B",
+      "evidence": "Scytale's team and platform transformed what seemed like a daunting task into a smooth, low-lift process. We couldn't have achieved SOC 2 in just four months without them. — Kabir Mathur, CEO & Founder, Leen",
+      "source_url": "https://scytale.ai/customers/leen/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Legit Security",
+      "domain": "legitsecurity.com",
+      "grade": "B",
+      "evidence": "Between automation technology and compliance advisory, Scytale got us SOC 2 compliant in a way we could not have done by ourselves - fast, automated and efficient! — Liav Caspi, CTO & Co-Founder",
+      "source_url": "https://scytale.ai/customers/legitsecurity/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "MiniHotel",
+      "domain": "minihotel.io",
+      "grade": "B",
+      "evidence": "Scytale delivered clear, actionable findings on our cloud applications, ranked by severity so we knew exactly what to fix first. — Yuval Shtokhamer, CEO & Co-Founder, MiniHotel",
+      "source_url": "https://scytale.ai/customers/minihotel-turns-pen-testing-into-independent-proof-for-partner-security-reviews/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Monto",
+      "domain": "montopay.com",
+      "grade": "B",
+      "evidence": "With Scytale, I had a clear understanding of the SOC 2 process within days instead of months. Without Scytale, attaining the report would have been a harsh process. — Yoav Shotland, Co-Founder & CTO, Monto",
+      "source_url": "https://scytale.ai/customers/monto/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "PassportCard",
+      "domain": "passportcard.com",
+      "grade": "B",
+      "evidence": "As PassportCard transitioned into a full-fledged insurance company, we faced new SOX compliance challenges. — Dolev Weiss, Corporate SOX Manager, PassportCard",
+      "source_url": "https://scytale.ai/customers/passportcard-strengtened-sox-itgc-with-scytale/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "PayEm",
+      "domain": "payem.com",
+      "grade": "B",
+      "evidence": "Scytale exceeded our expectations. Scytale is the perfect combination of technology and advisory. — Omer Rimoch, CTO, PayEm",
+      "source_url": "https://scytale.ai/customers/payem/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Peach Payments",
+      "domain": "peachpayments.com",
+      "grade": "B",
+      "evidence": "As we expanded, Scytale has been key in helping us stay on top of regulatory requirements. The platform is scalable, flexible, and keeps us compliant as we grow. — Judy Winn, Head of Information Security",
+      "source_url": "https://scytale.ai/customers/peach-payments-improves-continuous-compliance-while-expanding-across-africa/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Phinergy",
+      "domain": "phinergy.com",
+      "grade": "B",
+      "evidence": "The one thing I don't have enough of is time, so automating ITGC audits was instantly appealing. — Liza Ohayan, CFO, Phinergy",
+      "source_url": "https://scytale.ai/customers/how-phinergy-automated-itgc-audits-with-scytale/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Polar Security",
+      "domain": "polar.security",
+      "grade": "B",
+      "evidence": "In the past, I did the SOC 2 process alone. Now with Scytale, getting SOC 2 compliant is super simple, quick and easy to manage. — Shiran Bardugo, Director of DevSecOps, Polar Security",
+      "source_url": "https://scytale.ai/customers/polarsecurity/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Prestatech",
+      "domain": "prestatech.com",
+      "grade": "B",
+      "evidence": "Scytale scans the real environment and shows you exactly what you have, what you're missing and what you still need to do. — Granit Gashi, CTO, Prestatech",
+      "source_url": "https://scytale.ai/customers/german-fintech-prestatech-accelerates-us-expansion-by-running-iso-27001-and-soc-2-with-scytale/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Reco",
+      "domain": "reco.ai",
+      "grade": "B",
+      "evidence": "Scytale took 95% of the SOC 2 compliance workload off my shoulders. It was a great partnership right from the kickoff meeting! — Gal Nakash, Co-founder & CTO, RecoLabs",
+      "source_url": "https://scytale.ai/customers/recolabs/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Rezonate",
+      "domain": "rezonate.io",
+      "grade": "B",
+      "evidence": "A completely customized and streamlined security compliance process with Scytale, that we could not possibly achieve alone. — Ori Amiga, Co-Founder & CTO, Rezonate",
+      "source_url": "https://scytale.ai/customers/rezonate/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Sharegain",
+      "domain": "sharegain.com",
+      "grade": "B",
+      "evidence": "Scytale's automation was the hero in our SOC 2 story, saving us months in manual evidence collection. — Matthew Barnett, Head of Operations, Sharegain",
+      "source_url": "https://scytale.ai/customers/sharegain/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Sport Alliance",
+      "domain": "sportalliance.com",
+      "grade": "B",
+      "evidence": "ISO 27001 is about continuous improvement of resilience. With Scytale, we live it in a structured way - guided through every control, with minimal work required from our team. — Alexander Groth, IT Compliance Lead",
+      "source_url": "https://scytale.ai/customers/sport-alliance-builds-scalable-continuous-compliance-with-scytale/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SundaySky",
+      "domain": "sundaysky.com",
+      "grade": "B",
+      "evidence": "By aligning compliance with continuous monitoring, Scytale reduced operational overhead, lowered costs, and gave us ongoing confidence in our compliance posture. — Amit Levran, Head of Security",
+      "source_url": "https://scytale.ai/customers/sundaysky-moves-from-reactive-audits-to-continuous-compliance-with-scytale/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Totango",
+      "domain": "totango.com",
+      "grade": "B",
+      "evidence": "Scytale's compliance automation technology allowed us to get SOC 2 audit-ready in record time. — Totango",
+      "source_url": "https://scytale.ai/customers/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "TrialX",
+      "domain": "trialx.com",
+      "grade": "B",
+      "evidence": "Our SOC 2 and HIPAA compliance journey was a breeze with Scytale's support, all thanks to Scytale's team who kept us motivated and on track every step of the way! — Priya Menon, VP Operations & Compliance Officer",
+      "source_url": "https://scytale.ai/customers/trialx/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Trippz",
+      "domain": "trippz.io",
+      "grade": "B",
+      "evidence": "There's no way you can achieve SOC 2 compliance without an expert. The compliance team at Scytale is the biggest differentiator for us. — Ingmar Lambregts, Founder, Trippz",
+      "source_url": "https://scytale.ai/customers/trippz/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Tune Insight",
+      "domain": "tuneinsight.com",
+      "grade": "B",
+      "evidence": "It's a guarantee for us to move forward with large enterprises, thanks to Scytale ensuring our ongoing GDPR compliance and ISO 27001 certification. — Juan Ramon Troncoso-Pastoriza, Co-Founder & CEO",
+      "source_url": "https://scytale.ai/customers/tune-insight/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Upsolver",
+      "domain": "upsolver.com",
+      "grade": "B",
+      "evidence": "It was so simple to track our audit-readiness inside Scytale and every detail was easily available. — Eran Malovany, Project Management Officer, Upsolver",
+      "source_url": "https://scytale.ai/customers/upsolver/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Vaultree",
+      "domain": "vaultree.com",
+      "grade": "B",
+      "evidence": "Between the dedicated team of compliance experts and the automation platform, Scytale simplified our SOC 2 process significantly! — Natalia Espanhol, Project Manager, Vaultree",
+      "source_url": "https://scytale.ai/customers/vaultree/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Worldbox",
+      "domain": "worldbox.net",
+      "grade": "B",
+      "evidence": "Scytale has helped us put in place a much more structured compliance framework that supports the security and assurance expectations of our enterprise customers. — Edward Sornio, CEO, Worldbox",
+      "source_url": "https://scytale.ai/customers/worldbox-builds-enterprise-ready-trust-and-compliance-infrastructure-with-scytale/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Zesty",
+      "domain": "zesty.co",
+      "grade": "B",
+      "evidence": "Scytale's automation tool was exactly what we were looking for in order to make our SOC 2 efforts as fast and simple as possible. — Marina Vinokurov, Program Manager, Zesty",
+      "source_url": "https://scytale.ai/customers/zesty/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "acsense",
+      "domain": "acsense.com",
+      "grade": "C",
+      "evidence": "acsense customer case study on Scytale (Muli Motola, CEO & Co-Founder). — Scytale case study",
+      "source_url": "https://scytale.ai/customers/acsense/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "ArborKnot",
+      "domain": "arborknot.com",
+      "grade": "C",
+      "evidence": "Why ArborKnot Chose Scytale to Streamline Their SOC 2 Compliance (Arik Metzer, Chief Privacy Officer). — Scytale case study",
+      "source_url": "https://scytale.ai/customers/why-arborkot-chose-scytale-to-streamline-their-soc-2-compliance/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Biobeat",
+      "domain": "bio-beat.com",
+      "grade": "C",
+      "evidence": "Biobeat customer case study on Scytale (Roi Novitarger, VP Software). — Scytale case study",
+      "source_url": "https://scytale.ai/customers/biobeat/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Complyt",
+      "domain": "complyt.io",
+      "grade": "C",
+      "evidence": "Tal Bar David, CEO and Founder of Complyt, explains how the tax compliance startup decided to undergo SOC 2 compliance with Scytale. — Scytale case study",
+      "source_url": "https://scytale.ai/customers/complyt/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "DarioHealth",
+      "domain": "dariohealth.com",
+      "grade": "C",
+      "evidence": "How Dario Health Modernized SOX Compliance and Boosted Efficiency with Scytale. — Scytale case study",
+      "source_url": "https://scytale.ai/customers/how-dario-health-modernized-sox-compliance-and-boosted-efficiency/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Fiverr",
+      "domain": "fiverr.com",
+      "grade": "C",
+      "evidence": "How Fiverr Streamlined ITGC Audits with Scytale. — Scytale case study",
+      "source_url": "https://scytale.ai/customers/how-fiverr-streamlined-itgc-audits/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "JUMBOmail",
+      "domain": "jumbomail.me",
+      "grade": "C",
+      "evidence": "JUMBOmail Leverages Scytale's Expert-Driven Automation (Eran Ronen, Founder & CEO). — Scytale case study",
+      "source_url": "https://scytale.ai/customers/jumbomail-leverages-scytales-expert-driven-automation/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Lama AI",
+      "domain": "lama.ai",
+      "grade": "C",
+      "evidence": "Lama AI Signs More Customers in 2022 With Their SOC 2 Report. — Scytale case study",
+      "source_url": "https://scytale.ai/customers/lama-ai-signs-more-customers-in-2022-with-their-soc-2-report/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Lightricks",
+      "domain": "lightricks.com",
+      "grade": "C",
+      "evidence": "Lightricks Streamlines IPO Readiness with Scytale. — Scytale customer case study",
+      "source_url": "https://scytale.ai/customers/lightricks-streamlines-ipo-readiness-with-scytale/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Novacy",
+      "domain": "novacy.io",
+      "grade": "C",
+      "evidence": "Novacy customer case study on Scytale (Or Biderman, CEO & Co-Founder). — Scytale case study",
+      "source_url": "https://scytale.ai/customers/novacy/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Perion",
+      "domain": "perion.com",
+      "grade": "C",
+      "evidence": "Perion Automates ITGC Testing With Scytale. — Scytale case study",
+      "source_url": "https://scytale.ai/customers/perion-automates-itgc-testing-with-scytale/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Playroll",
+      "domain": "playroll.com",
+      "grade": "C",
+      "evidence": "Playroll customer case study on Scytale (Dena Singer, Legal Counsel). — Scytale case study",
+      "source_url": "https://scytale.ai/customers/playroll/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "ShareForce",
+      "domain": "shareforce.net",
+      "grade": "C",
+      "evidence": "ShareForce customer case study on Scytale (Nathan Culverwell, Compliance Administrator). — Scytale case study",
+      "source_url": "https://scytale.ai/customers/shareforce/",
+      "confidence": "Likely"
+    }
+  ],
+  "generated_at": "2026-11-23T19:59:52Z",
+  "company_count": 60
+}
