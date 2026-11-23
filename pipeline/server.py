@@ -53,6 +53,24 @@ db.init_db()
 # In-memory job store (maps job_id → job state while running)
 jobs: dict = {}
 
+# Finished jobs stay in memory long enough for the results page to poll them,
+# then get dropped so the store doesn't grow until Render's memory limit
+# restarts the instance. Results are already persisted in the DB.
+JOB_TTL_SECONDS = int(os.environ.get("JOB_TTL_SECONDS", 2 * 60 * 60))
+STUCK_JOB_SECONDS = 6 * 60 * 60
+
+
+def _purge_old_jobs() -> None:
+    now = datetime.utcnow()
+    for job_id, job in list(jobs.items()):
+        try:
+            age = (now - datetime.fromisoformat(job["created_at"])).total_seconds()
+        except (KeyError, ValueError, TypeError):
+            age = STUCK_JOB_SECONDS
+        limit = STUCK_JOB_SECONDS if job.get("status") == "running" else JOB_TTL_SECONDS
+        if age >= limit:
+            jobs.pop(job_id, None)
+
 # Results saved before this timestamp came from a pipeline that could not see
 # customer logo walls, so they under-report badly. Ignoring them makes the next
 # search for each domain re-run once, then cache normally. Bump this date
@@ -371,6 +389,8 @@ async def start_search(req: SearchRequest, background_tasks: BackgroundTasks):
 
     if not domain:
         raise HTTPException(status_code=400, detail="Domain is required")
+
+    _purge_old_jobs()
 
     job_id = str(uuid.uuid4())
     result_id = str(uuid.uuid4())
