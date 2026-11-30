@@ -1,0 +1,227 @@
+{
+  "competitor": {
+    "name": "TrustCloud",
+    "slug": "trustcloud",
+    "domain": "trustcloud.ai"
+  },
+  "companies": [
+    {
+      "name": "Andesite",
+      "domain": "andesite.ai",
+      "grade": "A",
+      "evidence": "Continuous auditing and third-party risk management gave us the agility of a startup with the rigor of an enterprise.",
+      "source_url": "https://www.trustcloud.ai/case-study/how-andesite-achieved-enterprise-grade-security-and-continuous-compliance-in-record-time/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "AtScale",
+      "domain": "atscale.com",
+      "grade": "A",
+      "evidence": "With TrustCloud, we don't worry about SOC2 compliance. They've delivered a best-in-class solution.",
+      "source_url": "https://www.trustcloud.ai/case-study/atscale-building-trust-and-delivering-insights-with-trustcloud/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "BigSpring",
+      "domain": "bigspring.io",
+      "grade": "A",
+      "evidence": "I would say we probably spent 80% less time and effort on the renewal audit.",
+      "source_url": "https://www.trustcloud.ai/case-study/bigspring/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Cribl",
+      "domain": "cribl.io",
+      "grade": "A",
+      "evidence": "Two years ago, it took four to six weeks to complete a questionnaire. Now, it takes about 2 days.",
+      "source_url": "https://www.trustcloud.ai/case-study/cribl-turns-customer-assurance-into-revenue-with-trustcloud/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "DataRobot",
+      "domain": "datarobot.com",
+      "grade": "A",
+      "evidence": "[If] somebody wants a security questionnaire done quick, fast, and in a hurry, I can do it. \u2014 James Scheffler, Head of Security",
+      "source_url": "https://www.trustcloud.ai/case-study/datarobot/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Evisort",
+      "domain": "evisort.com",
+      "grade": "A",
+      "evidence": "At Evisort, we've built an AI-native platform for legal professionals with very high standards.",
+      "source_url": "https://www.trustcloud.ai/case-study/evisort-sets-a-new-standard-for-responsible-ai-with-trustcloud/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Gremlin",
+      "domain": "gremlin.com",
+      "grade": "A",
+      "evidence": "TrustCloud had this ethos of a customer-first approach which was different than what we had seen before.",
+      "source_url": "https://www.trustcloud.ai/case-study/gremlin/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Icon",
+      "domain": "icon.com",
+      "grade": "A",
+      "evidence": "Our compliance program isn't something we worry about on a day-to-day basis anymore.",
+      "source_url": "https://www.trustcloud.ai/case-study/icon/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "IMO Health",
+      "domain": "imohealth.com",
+      "grade": "A",
+      "evidence": "The ability to see how risks, controls, and systems connect has been really transformative. \u2014 Lori Kevin, VP Security and Compliance",
+      "source_url": "https://www.trustcloud.ai/case-study/how-imo-health-transformed-enterprise-risk-management-and-built-a-security-culture/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "MeBeBot",
+      "domain": "mebebot.com",
+      "grade": "A",
+      "evidence": "TrustCloud itself is really easy to use and is very intuitive, I like how it guides you through the path.",
+      "source_url": "https://www.trustcloud.ai/case-study/mebebot/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Northwinds",
+      "domain": "northwinds.com",
+      "grade": "A",
+      "evidence": "We still get the same number of questionnaires, but because our library is built up, it has really cut down on the response time.",
+      "source_url": "https://www.trustcloud.ai/case-study/from-security-questionnaire-chaos-to-complete-confidence/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Qrypt",
+      "domain": "qrypt.com",
+      "grade": "A",
+      "evidence": "The real nuts and bolts\u2014the actual engineering\u2014happen with Eugene. He and I are trading notes at least once a day.",
+      "source_url": "https://www.trustcloud.ai/case-study/qrypt-trustcloud-quantum-startup-enterprise-trust/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Robin",
+      "domain": "robinpowered.com",
+      "grade": "A",
+      "evidence": "The majority of people we've referred to TrustCloud have either withdrawn their questionnaires or never issued one.",
+      "source_url": "https://www.trustcloud.ai/case-study/robin-put-end-security-questionnaires/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Sevco Security",
+      "domain": "sevco.io",
+      "grade": "A",
+      "evidence": "I think products like this are the future; it's not just compliance for compliance's sake.",
+      "source_url": "https://www.trustcloud.ai/case-study/sevco-security/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Volpara Health",
+      "domain": "volparahealth.com",
+      "grade": "A",
+      "evidence": "The TrustCloud solutions ended up winning out when we considered the breadth of offerings.",
+      "source_url": "https://www.trustcloud.ai/case-study/volpara-health/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Zasio",
+      "domain": "zasio.com",
+      "grade": "A",
+      "evidence": "TrustCloud has become our one-stop shop for everything related to SOC 2. \u2014 Warren Bean, VP Technology & Product Development",
+      "source_url": "https://www.trustcloud.ai/case-study/zasio-automates-soc-2-compliance-and-builds-customer-trust-with-trustcloud/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "AceUp",
+      "domain": "aceup.com",
+      "grade": "B",
+      "evidence": "AceUp Trust Center - Powered by TrustShare",
+      "source_url": "https://community.trustcloud.ai/company/aceup/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Assignar",
+      "domain": "assignar.com",
+      "grade": "B",
+      "evidence": "Assignar Trust Center - Powered by TrustShare",
+      "source_url": "https://community.trustcloud.ai/company/assignar/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Corelight",
+      "domain": "corelight.com",
+      "grade": "B",
+      "evidence": "Listed in the customer logo wall on TrustCloud's customers page.",
+      "source_url": "https://www.trustcloud.ai/customers/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "DANAconnect",
+      "domain": "danaconnect.com",
+      "grade": "B",
+      "evidence": "DANAconnect Trust Center - Powered by TrustShare",
+      "source_url": "https://community.trustcloud.ai/company/danaconnect/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Forescout",
+      "domain": "forescout.com",
+      "grade": "B",
+      "evidence": "Listed in the customer logo wall on TrustCloud's customers page.",
+      "source_url": "https://www.trustcloud.ai/customers/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "MachineMetrics",
+      "domain": "machinemetrics.com",
+      "grade": "B",
+      "evidence": "MachineMetrics Trust Center - Powered by TrustShare",
+      "source_url": "https://community.trustcloud.ai/company/machinemetrics/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "PDS Health",
+      "domain": "pdshealth.com",
+      "grade": "B",
+      "evidence": "Listed in the customer logo wall on TrustCloud's customers page.",
+      "source_url": "https://www.trustcloud.ai/customers/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "ProcureSpark",
+      "domain": "procurespark.com",
+      "grade": "B",
+      "evidence": "ProcureSpark, Inc. Trust Center - Powered by TrustShare",
+      "source_url": "https://community.trustcloud.ai/company/procurespark-inc/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "ThoughtSpot",
+      "domain": "thoughtspot.com",
+      "grade": "B",
+      "evidence": "ThoughtSpot Trust Center - Powered by TrustShare",
+      "source_url": "https://community.trustcloud.ai/company/thoughtspot/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Verato",
+      "domain": "verato.com",
+      "grade": "B",
+      "evidence": "Verato Trust Center - Powered by TrustShare",
+      "source_url": "https://community.trustcloud.ai/company/verato/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Snyk",
+      "domain": "snyk.io",
+      "grade": "C",
+      "evidence": "Listed as a customer on TrustCloud's (Kintent) customer page; no direct testimonial.",
+      "source_url": "https://www.trustcloud.ai/kintent_customers/snyk/",
+      "confidence": "Likely"
+    }
+  ],
+  "generated_at": "2026-11-30T20:44:18Z",
+  "company_count": 27
+}
