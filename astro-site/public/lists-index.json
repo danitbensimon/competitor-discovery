@@ -142,5 +142,11 @@
     "name": "trustcloud",
     "domain": "trustcloud.ai",
     "count": 27
+  },
+  {
+    "slug": "recordedfuture",
+    "name": "recorded future",
+    "domain": "recordedfuture.com",
+    "count": 67
   }
 ]

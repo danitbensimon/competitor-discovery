@@ -1,0 +1,547 @@
+{
+  "competitor": {
+    "name": "Recorded Future",
+    "slug": "recordedfuture",
+    "domain": "recordedfuture.com"
+  },
+  "companies": [
+    {
+      "name": "Allied Bank Limited",
+      "domain": "abl.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "We cannot imagine a security operations center at Allied Bank without Recorded Future.",
+      "source_url": "https://www.recordedfuture.com/case-study/allied-bank-limited"
+    },
+    {
+      "name": "Bitdefender",
+      "domain": "bitdefender.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future plays a key role in aggregating and correlating data for a comprehensive image of the threat landscape.",
+      "source_url": "https://www.recordedfuture.com/case-study/bitdefenders-mdr-threat-hunters-detect-and-stop-threats-faster-with-recorded-future"
+    },
+    {
+      "name": "Butler Snow LLP",
+      "domain": "butlersnow.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Now, with Recorded Future, it's an automated part of my regular workflow.",
+      "source_url": "https://www.recordedfuture.com/case-study/butler-snow-protects-its-brand-and-clients-with-intelligence-from-recorded-future"
+    },
+    {
+      "name": "Canva",
+      "domain": "canva.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "With Recorded Future, we can pull commercial feeds, open-source intel, and alerts into one place to contextualize our work.",
+      "source_url": "https://www.recordedfuture.com/case-study/canva"
+    },
+    {
+      "name": "Citizens Financial Group",
+      "domain": "citizensbank.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future saves us a ton of time by alerting us to targeted threats.",
+      "source_url": "https://www.recordedfuture.com/case-study/citizens-financial-group-banks-on-threat-intelligence"
+    },
+    {
+      "name": "Cowbell",
+      "domain": "cowbell.insure",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future checked all the boxes, not only because of the quality of its data, but also the team's understanding of our intelligence needs.",
+      "source_url": "https://www.recordedfuture.com/case-study/cowbell"
+    },
+    {
+      "name": "DuPont",
+      "domain": "dupont.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "I had known about Recorded Future for many years, and had worked with and trusted the company during my time in the private sector.",
+      "source_url": "https://www.recordedfuture.com/case-study/dupont"
+    },
+    {
+      "name": "Elexon",
+      "domain": "elexon.co.uk",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future is our first 'go to' resource.",
+      "source_url": "https://www.recordedfuture.com/case-study/lighting-the-way-with-intelligence-elexon-gets-ahead-of-threats-with-recorded-future"
+    },
+    {
+      "name": "H.I.S. Co.",
+      "domain": "his-group.co.jp",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "There is a night-and-day difference in our sense of security compared to before Recorded Future.",
+      "source_url": "https://www.recordedfuture.com/case-study/his"
+    },
+    {
+      "name": "Highmark Health",
+      "domain": "highmarkhealth.org",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Threat intelligence from Recorded Future was imperative during this incident, from real-time alerts to automated IOC ingestion.",
+      "source_url": "https://www.recordedfuture.com/case-study/highmark-health-accelerates-soc-automation-with-recorded-future"
+    },
+    {
+      "name": "Hughes Federal Credit Union",
+      "domain": "hughesfcu.org",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future is invaluable, as it helps us determine whether something is an active threat or a past threat.",
+      "source_url": "https://www.recordedfuture.com/case-study/recorded-future-more-than-doubles-the-power-of-credit-union-security-team"
+    },
+    {
+      "name": "INVESTBANK",
+      "domain": "investbank.jo",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "With Recorded Future, we can mitigate cybersecurity risk, avoid unforeseen events, and take informed action.",
+      "source_url": "https://www.recordedfuture.com/case-study/investbank"
+    },
+    {
+      "name": "Khaleeji Bank",
+      "domain": "khaleeji.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future stands out for its ability to deliver threat intelligence specific to the Middle East.",
+      "source_url": "https://www.recordedfuture.com/case-study/khaleeji-bank-protects-brand-and-reputation"
+    },
+    {
+      "name": "Landis+Gyr",
+      "domain": "landisgyr.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future's threat intelligence gives us overall visibility of the threat actors who can target us.",
+      "source_url": "https://www.recordedfuture.com/case-study/landis-gyr"
+    },
+    {
+      "name": "Merck KGaA",
+      "domain": "merckgroup.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future gave us a very competitive advantage; without Recorded Future we would be in a very different position.",
+      "source_url": "https://www.recordedfuture.com/case-study/merck-kgaa-darmstadt-germany"
+    },
+    {
+      "name": "NOV Inc. (National Oilwell Varco)",
+      "domain": "nov.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "We were able to partner with Recorded Future to get the intel feeds we need to conduct our automation efforts.",
+      "source_url": "https://www.recordedfuture.com/case-study/nov-uses-the-recorded-future-intelligence-cloud-to-defend-against-nation-states-and-adopt-zero-trust"
+    },
+    {
+      "name": "Novavax",
+      "domain": "novavax.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future is giving us insight into the unknown.",
+      "source_url": "https://www.recordedfuture.com/case-study/novavax"
+    },
+    {
+      "name": "Panasonic Group",
+      "domain": "panasonic.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Using Recorded Future to match logs with IOC, we discovered new threats that could not be detected by EDR alone.",
+      "source_url": "https://www.recordedfuture.com/case-study/panasonic"
+    },
+    {
+      "name": "SEGA SAMMY Holdings",
+      "domain": "segasammy.co.jp",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "We discussed the possibility of using threat intelligence as one of the tools to dig deeper.",
+      "source_url": "https://www.recordedfuture.com/case-study/segasammy"
+    },
+    {
+      "name": "Siemens Energy",
+      "domain": "siemens-energy.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future threat intelligence helps us proactively map and discover the threat actors before they are in our environment.",
+      "source_url": "https://www.recordedfuture.com/case-study/siemens"
+    },
+    {
+      "name": "Stadtwerke Klagenfurt Group",
+      "domain": "stw.at",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future helps us to decide very quickly whether to take further action.",
+      "source_url": "https://www.recordedfuture.com/blog/security-control-feeds"
+    },
+    {
+      "name": "Superhuman",
+      "domain": "superhuman.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future enriches and drives our security operations. It's especially valuable during incident triage and response.",
+      "source_url": "https://www.recordedfuture.com/case-study/superhuman"
+    },
+    {
+      "name": "TBI Bank",
+      "domain": "tbibank.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "We identified that Recorded Future provides the most valuable real-time information relevant to our region and financial sector.",
+      "source_url": "https://www.recordedfuture.com/case-study/tbi-bank"
+    },
+    {
+      "name": "Toshiba",
+      "domain": "toshiba.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "...later to choosing Recorded Future as our intelligence provider.",
+      "source_url": "https://www.recordedfuture.com/case-study/toshiba"
+    },
+    {
+      "name": "Visma",
+      "domain": "visma.com",
+      "grade": "A",
+      "confidence": "Verified+",
+      "evidence": "Recorded Future is a key source of intelligence that we use for IOCs when we're doing threat hunting.",
+      "source_url": "https://www.recordedfuture.com/case-study/visma-evolves-worldwide-security-program-with-recorded-future"
+    },
+    {
+      "name": "Accenture",
+      "domain": "accenture.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Helps us check recent threat or attack-based activity on our company domain.",
+      "source_url": "https://www.peerspot.com/products/recorded-future-pros-and-cons"
+    },
+    {
+      "name": "CareFirst",
+      "domain": "carefirst.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Rich Plummer, Manager of Threat Intelligence at CareFirst, led the transformation of its threat intelligence program.",
+      "source_url": "https://www.recordedfuture.com/building-successful-threat-intelligence-program-recorded-future"
+    },
+    {
+      "name": "Chevron",
+      "domain": "chevron.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Recorded Future has positively impacted our organization as we are able to cover a lot of sources.",
+      "source_url": "https://www.peerspot.com/products/recorded-future-reviews?review_id=166690"
+    },
+    {
+      "name": "Cummins Inc.",
+      "domain": "cummins.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "The first tool I go to every morning is Attack Surface Intelligence.",
+      "source_url": "https://malware.news/t/how-security-leaders-defend-their-first-and-third-party-attack-surfaces/91412"
+    },
+    {
+      "name": "Cyber Security Agency of Singapore",
+      "domain": "csa.gov.sg",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Our partnership with Recorded Future will provide opportunities for joint threat research activities.",
+      "source_url": "https://www.recordedfuture.com/newsroom/press-releases/recorded-future-singapores-cyber-security-agency-sign-memorandum"
+    },
+    {
+      "name": "Defense Information Systems Agency (DISA)",
+      "domain": "disa.mil",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Task awarded to provide Recorded Future threat intelligence platform subscriptions to the Defense Information Systems Agency (DISA).",
+      "source_url": "https://orangeslices.ai/disa-inks-contract-to-acquire-recorded-future-threat-intelligence-platform-subscriptions/"
+    },
+    {
+      "name": "Deloitte",
+      "domain": "deloitte.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "The tool helps our SOC team save 30 to 40 percent of effort due to the reduction of manual threat detection.",
+      "source_url": "https://www.peerspot.com/products/recorded-future-pros-and-cons"
+    },
+    {
+      "name": "Eos Energy Enterprises",
+      "domain": "eose.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "The features that are most valuable are its AI-driven capabilities.",
+      "source_url": "https://www.peerspot.com/products/recorded-future-pros-and-cons"
+    },
+    {
+      "name": "Fujitsu",
+      "domain": "fujitsu.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "We are able to turn information into intelligence using Recorded Future.",
+      "source_url": "https://www.featuredcustomers.com/vendor/recorded-future"
+    },
+    {
+      "name": "Los Angeles Information Technology Agency",
+      "domain": "lacity.gov",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "With the help of Recorded Future's security intelligence solution, the ITA was able to streamline task management and secure confidential data for the city.",
+      "source_url": "https://www.carahsoft.com/resources/recorded-future-threat-intelligence-defends-la-case-study-2022"
+    },
+    {
+      "name": "Mastercard",
+      "domain": "mastercard.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Mastercard's new solution integrates Mastercard's global fraud data with threat intelligence from Recorded Future.",
+      "source_url": "https://fintechnews.sg/120680/security/mastercard-threat-intelligence/"
+    },
+    {
+      "name": "NTT",
+      "domain": "global.ntt",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Recorded Future has become an important tool that our research team uses daily.",
+      "source_url": "https://www.featuredcustomers.com/vendor/recorded-future"
+    },
+    {
+      "name": "Nuspire",
+      "domain": "nuspire.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Nuspire partnered with Recorded Future to deliver clients with actionable threat intelligence that reduces risk with real-time data.",
+      "source_url": "https://www.prnewswire.com/news-releases/nuspire-delivers-advanced-threat-intelligence-through-partnership-with-recorded-future-301151770.html"
+    },
+    {
+      "name": "Office of the Director of National Intelligence (ODNI)",
+      "domain": "dni.gov",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Recorded Future announced its selection as a cornerstone partner for the ODNI Sentinel Horizon program.",
+      "source_url": "https://aapnews.aap.com.au/aapreleases/cision20241025AE40127"
+    },
+    {
+      "name": "Rivian",
+      "domain": "rivian.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "How Rivian's security team enhanced their operations with intelligence to protect customer data.",
+      "source_url": "https://www.recordedfuture.com/building-successful-threat-intelligence-program-recorded-future"
+    },
+    {
+      "name": "SITA",
+      "domain": "sita.aero",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "SITA uses Recorded Future to monitor over 650,000 sources for threat intelligence.",
+      "source_url": "https://www.featuredcustomers.com/vendor/recorded-future"
+    },
+    {
+      "name": "Splunk",
+      "domain": "splunk.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Combining Recorded Future with Splunk makes for faster and more accurate enrichment of indicators.",
+      "source_url": "https://www.featuredcustomers.com/vendor/recorded-future"
+    },
+    {
+      "name": "Swedbank",
+      "domain": "swedbank.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Swedbank leverages Recorded Future Card Fraud Intelligence; cards preemptively blocked and replaced increased by 80 percent.",
+      "source_url": "https://www.recordedfuture.com/case-studies"
+    },
+    {
+      "name": "The Home Depot",
+      "domain": "homedepot.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Robert Moody from Home Depot leverages actionable intelligence to protect the most critical areas.",
+      "source_url": "https://www.recordedfuture.com/building-successful-threat-intelligence-program-recorded-future"
+    },
+    {
+      "name": "Toyota Motor North America",
+      "domain": "toyota.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "The timeliness of being able to take compromised credentials out of the marketplace is really beneficial.",
+      "source_url": "https://malware.news/t/how-security-leaders-defend-their-first-and-third-party-attack-surfaces/91412"
+    },
+    {
+      "name": "U.S. Cyber Command",
+      "domain": "cybercom.mil",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Cyber Command will use the company's intelligence tools to support its operation and defense of the Department of Defense Information Networks.",
+      "source_url": "https://fedscoop.com/recorded-future-cyber-command-contract/"
+    },
+    {
+      "name": "U.S. Department of Homeland Security",
+      "domain": "dhs.gov",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "The Recorded Future Platform was included in the CDM Approved Product List for the DHS Continuous Diagnostics and Mitigation program.",
+      "source_url": "https://www.prnewswire.com/news-releases/recorded-future-added-to-the-department-of-homeland-securitys-continuous-diagnostics-and-mitigation-programs-approved-products-list-300764971.html"
+    },
+    {
+      "name": "U.S. Department of the Treasury",
+      "domain": "treasury.gov",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Named end-user for Recorded Future Platform subscription services (Office of Terrorism and Financial Intelligence).",
+      "source_url": "https://www.highergov.com/contract-opportunity/recorded-futures-subscription-service-for-treasury-2032h324r00016-o-a3946/"
+    },
+    {
+      "name": "U.S. Secret Service",
+      "domain": "secretservice.gov",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Secret Service issued Justification FY22-0034 for Brand Name Justification for Recorded Future.",
+      "source_url": "https://www.highergov.com/contract-opportunity/brand-name-justification-for-recorded-future-fy22-0034-u-4b124/"
+    },
+    {
+      "name": "Ukraine State Cyber Protection Center (SSSCIP)",
+      "domain": "cip.gov.ua",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "The State Cyber Protection Center was given the opportunity to use the Recorded Future Intelligence Cloud Platform modules.",
+      "source_url": "https://rubryka.com/en/2023/12/18/rozviduvalno-analitychna-kompaniya-recorded-future-vydilyt-23-mln-dlya-kiberzahystu-ukrayiny-dlya-chogo-tse-rishennya/"
+    },
+    {
+      "name": "Wipro",
+      "domain": "wipro.com",
+      "grade": "B",
+      "confidence": "Verified",
+      "evidence": "Wipro will embed Recorded Future intelligence into a Managed Threat Intelligence and Brand Monitoring service under Wipro's MSSP portfolio.",
+      "source_url": "https://www.prnewswire.com/news-releases/recorded-future-announces-strategic-partnership-with-wipro-to-deliver-ai-powered-threat-intelligence-at-global-enterprise-scale-302789016.html"
+    },
+    {
+      "name": "Allstate",
+      "domain": "allstate.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "Atos",
+      "domain": "atos.net",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "Barracuda Networks",
+      "domain": "barracuda.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "CNP Assurances",
+      "domain": "cnp.fr",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "Cognizant",
+      "domain": "cognizant.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company using Recorded Future in the Enlyft install-base database.",
+      "source_url": "https://enlyft.com/tech/products/recorded-future"
+    },
+    {
+      "name": "Cyderes",
+      "domain": "cyderes.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "Cyware",
+      "domain": "cyware.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "eSentire",
+      "domain": "esentire.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "GoDaddy",
+      "domain": "godaddy.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company using Recorded Future in the Enlyft install-base database.",
+      "source_url": "https://enlyft.com/tech/products/recorded-future"
+    },
+    {
+      "name": "Lubrizol",
+      "domain": "lubrizol.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "Morrison Foerster",
+      "domain": "mofo.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "N-iX",
+      "domain": "n-ix.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "Newfold Digital",
+      "domain": "newfold.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "PCAOB",
+      "domain": "pcaobus.org",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    },
+    {
+      "name": "SAP",
+      "domain": "sap.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company using Recorded Future in the Enlyft install-base database.",
+      "source_url": "https://enlyft.com/tech/products/recorded-future"
+    },
+    {
+      "name": "Scan Global Logistics",
+      "domain": "scangl.com",
+      "grade": "C",
+      "confidence": "Likely",
+      "evidence": "Listed as a company with Recorded Future in its tech stack by TheirStack.",
+      "source_url": "https://theirstack.com/en/technology/recorded-future"
+    }
+  ],
+  "generated_at": "2026-12-07T21:12:47Z",
+  "company_count": 67
+}
