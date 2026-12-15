@@ -1,0 +1,739 @@
+{
+  "competitor": {
+    "name": "Red Points",
+    "slug": "redpoints",
+    "domain": "redpoints.com"
+  },
+  "companies": [
+    {
+      "name": "100%",
+      "domain": "ride100percent.com",
+      "grade": "A",
+      "evidence": "“Instead of waiting for a customer in Australia or a distributor in Germany to notice a listing and tell us about it, Red Points is practically finding them.”",
+      "source_url": "https://www.redpoints.com/case-study/100/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "ASICS",
+      "domain": "asics.com",
+      "grade": "A",
+      "evidence": "\"Thanks to Red Points, we have enhanced our ability to implement brand protection strategies, improving our PDCA cycle and significantly boosting our global enforcement success.\"",
+      "source_url": "https://www.redpoints.com/case-study/asics/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Burton",
+      "domain": "burton.com",
+      "grade": "A",
+      "evidence": "Burton partnered closely with Red Points to refine rules and strengthen validations, leading to a +40% in enforcement accuracy and faster takedown cycles across their program.",
+      "source_url": "https://www.redpoints.com/case-study/burton/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "CATAN",
+      "domain": "catan.com",
+      "grade": "A",
+      "evidence": "\"Red Points has enabled us to take out just under a quarter of a million fake games out of the market.\"",
+      "source_url": "https://www.redpoints.com/case-study/catan/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Cleto Reyes",
+      "domain": "cletoreyes.com",
+      "grade": "A",
+      "evidence": "“Since we’ve been with Red Points it’s given me peace of mind. I know that while we’re focusing on production, there’s a team protecting our brand.”",
+      "source_url": "https://www.redpoints.com/case-study/cleto-reyes/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Cotopaxi",
+      "domain": "cotopaxi.com",
+      "grade": "A",
+      "evidence": "“Through Red Points’ tech, the people and the team, we’ve been able to reach a 95% automation rate, detecting 110 fraud sites in peak seasons on a monthly basis.”",
+      "source_url": "https://www.redpoints.com/case-study/cotopaxi/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "DOPE",
+      "domain": "dope.com",
+      "grade": "A",
+      "evidence": "“We have recommended Red Points to several other businesses. It’s a solution invaluable to any successful ecommerce”",
+      "source_url": "https://www.redpoints.com/case-study/dope/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Essity",
+      "domain": "essity.com",
+      "grade": "A",
+      "evidence": "“I believe in the product that Red Points offers. It fits our way of working and provides us with clear KPIs that we can report back to our stakeholders, showing the effectiveness of our brand protection measures.”",
+      "source_url": "https://www.redpoints.com/case-study/essity/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "FILA",
+      "domain": "fila.com",
+      "grade": "A",
+      "evidence": "How Red Points helped Fila take down $570 million worth of fake products online",
+      "source_url": "https://www.redpoints.com/case-study/fila/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "FOREO",
+      "domain": "foreo.com",
+      "grade": "A",
+      "evidence": "How Red Points helped FOREO remove over $176.6 million worth of fake products online",
+      "source_url": "https://www.redpoints.com/case-study/foreo/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Graff",
+      "domain": "graff.com",
+      "grade": "A",
+      "evidence": "“With Red Points, we are able to operate at scale with greater confidence.”",
+      "source_url": "https://www.redpoints.com/case-study/graff/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Herbalife",
+      "domain": "herbalife.com",
+      "grade": "A",
+      "evidence": "\"What I like most about Red Points is the collaboration I have with the team. I really feel that they are our partners in addressing the problems.\"",
+      "source_url": "https://www.redpoints.com/case-study/herbalife/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Jacaranda Finance",
+      "domain": "jacarandafinance.com.au",
+      "grade": "A",
+      "evidence": "\"We experience fake social media accounts from time to time. With Red Points' help these accounts get taken down within 24hr.\"",
+      "source_url": "https://www.redpoints.com/case-study/jacaranda/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Kaspersky",
+      "domain": "kaspersky.com",
+      "grade": "A",
+      "evidence": "“Red Points gives us visibility across global marketplaces and everything is consolidated in a very easy to use platform.”",
+      "source_url": "https://www.redpoints.com/case-study/kaspersky/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "KEEN",
+      "domain": "keenfootwear.com",
+      "grade": "A",
+      "evidence": "“We’ve worked together with Red Points to get those rogue websites taken down as fast as possible. ”",
+      "source_url": "https://www.redpoints.com/case-study/keen/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Knockaround",
+      "domain": "knockaround.com",
+      "grade": "A",
+      "evidence": "“Red Points is helping us reach our long-term goals. The more money and time we have, the more we can focus on Knockaround”",
+      "source_url": "https://www.redpoints.com/case-study/knockaround/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Leader Entertainment (El Reino Infantil)",
+      "domain": "elreinoinfantil.com",
+      "grade": "A",
+      "evidence": "Having cutting-edge technological tools allows us to protect El Reino Infantil’s digital ecosystem, ensure the legitimate use of our content, and drive the sustainable growth of our IPs worldwide.",
+      "source_url": "https://www.redpoints.com/reviews/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "MVMT",
+      "domain": "mvmt.com",
+      "grade": "A",
+      "evidence": "“Red Points have saved us significant time and money, with a solution much more effective than our own efforts”",
+      "source_url": "https://www.redpoints.com/case-study/mvmt/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "PPA Tour (Professional Pickleball Association)",
+      "domain": "ppatour.com",
+      "grade": "A",
+      "evidence": "Red Points' efforts have helped us improve our YouTube strategy and better optimize our content.",
+      "source_url": "https://www.redpoints.com/social-video-growth/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Professional Triathletes Organisation (PTO)",
+      "domain": "protriathletes.org",
+      "grade": "A",
+      "evidence": "Red Points has been instrumental in protecting the rights of our content and allowed us to begin monetising our industry leading video productions.",
+      "source_url": "https://www.redpoints.com/social-video-growth/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "PUMA",
+      "domain": "puma.com",
+      "grade": "A",
+      "evidence": "Since working with Red Points the estimated value of counterfeits we removed is over half a billion USD.",
+      "source_url": "https://www.redpoints.com/industry/brand-protection-sports/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Pura Vida",
+      "domain": "puravidabracelets.com",
+      "grade": "A",
+      "evidence": "“Red Points has enabled our company to scale our business without worrying about counterfeits or frauds competing with our listings”",
+      "source_url": "https://www.redpoints.com/case-study/pura-vida/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Purple",
+      "domain": "purple.com",
+      "grade": "A",
+      "evidence": "While the technology has been superb, it allows us the freedom of time, but it’s the people that have really made the difference.",
+      "source_url": "https://www.redpoints.com/case-study/purple/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Real Madrid",
+      "domain": "realmadrid.com",
+      "grade": "A",
+      "evidence": "Red Points’ customers include Hugo Boss, Electrolux, Fila, Wahl Clipper, Real Madrid, 100%, and Puma.",
+      "source_url": "https://www.summitpartners.com/news/digital-revenue-recovery-company-red-points-raises-20-million-to-boost-its-global-growth-as-online-fraud-escalates",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "SproutWorld",
+      "domain": "sproutworld.com",
+      "grade": "A",
+      "evidence": "“We would never be able to monitor and combat counterfeits, replicas, copyright, and so on without a system like Red Points.”",
+      "source_url": "https://www.redpoints.com/case-study/sproutworld/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Stäubli",
+      "domain": "staubli.com",
+      "grade": "A",
+      "evidence": "Stäubli partnered with Red Points and adopted Red Points' brand-protection platform.",
+      "source_url": "https://www.casestudies.com/company/red-points/case-study/making-solar-power-plants-safer-through-trademark-protection",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Topcon",
+      "domain": "topcon.com",
+      "grade": "A",
+      "evidence": "\"I highly recommend Red Points to other B2B brands without hesitation. Red Points has proven to be immensely valuable in our efforts to combat counterfeit products and ensure the safety of our customers and distributors.\"",
+      "source_url": "https://www.redpoints.com/case-study/topcon/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Wahl Clipper",
+      "domain": "wahl.com",
+      "grade": "A",
+      "evidence": "Red Points’ customers include Hugo Boss, Electrolux, Fila, Wahl Clipper, Real Madrid, 100%, and Puma.",
+      "source_url": "https://www.summitpartners.com/news/digital-revenue-recovery-company-red-points-raises-20-million-to-boost-its-global-growth-as-online-fraud-escalates",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "1inch",
+      "domain": "1inch.io",
+      "grade": "B",
+      "evidence": "1,300+ companies trust Red Points to protect their brands and customers",
+      "source_url": "https://www.redpoints.com/industry/financial-services/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "AFG Distribution",
+      "domain": "afgdistribution.com",
+      "grade": "B",
+      "evidence": "Red Points' Seller Tracking now monitors AFG Distribution's entire online seller network",
+      "source_url": "https://www.casestudies.com/company/red-points/case-study/how-afg-used-red-points-seller-tracking-to-harmonize-its-distribution-network",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Atlanta United FC",
+      "domain": "atlutd.com",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Bang & Olufsen",
+      "domain": "bang-olufsen.com",
+      "grade": "B",
+      "evidence": "It names the likes of Bang & Olufsen, MVMT and DOPE among its client base.",
+      "source_url": "https://techcrunch.com/2019/04/03/red-points-closes-38m-series-c-for-its-antivirus-saas-for-brands",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Beautyblender",
+      "domain": "beautyblender.com",
+      "grade": "B",
+      "evidence": "Beautyblender has been using Red Points for over a year and more than 88,770 infringement cases have been detected",
+      "source_url": "https://www.redpoints.com/case-study/beautyblender/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Bilt Rewards",
+      "domain": "biltrewards.com",
+      "grade": "B",
+      "evidence": "Trusted by 1,400+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/deepfake-protection/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Caterpillar",
+      "domain": "caterpillar.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Charles Schwab",
+      "domain": "schwab.com",
+      "grade": "B",
+      "evidence": "Trusted by 1,400+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/deepfake-protection/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Chime",
+      "domain": "chime.com",
+      "grade": "B",
+      "evidence": "Trusted by 1,300+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/partners/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Clarks",
+      "domain": "clarks.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Concacaf",
+      "domain": "concacaf.com",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "CUPRA",
+      "domain": "cupraofficial.com",
+      "grade": "B",
+      "evidence": "1,300+ companies trust Red Points to protect their brands and customers",
+      "source_url": "https://www.redpoints.com/industry/automotive/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "David Trubridge",
+      "domain": "davidtrubridge.com",
+      "grade": "B",
+      "evidence": "“We have seen an increase of people selling copies of our products online. For us Red Points is crucial, so people know the real products are not those at a cheaper price.”",
+      "source_url": "https://www.redpoints.com/case-study/david-trubridge/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Dexas",
+      "domain": "dexas.com",
+      "grade": "B",
+      "evidence": "“The best benefit of working with Red Points is that it saves a tremendous amount of time, and it’s also been cost-effective for us”",
+      "source_url": "https://www.redpoints.com/case-study/dexas/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "DSM",
+      "domain": "dsm.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Electrolux",
+      "domain": "electrolux.com",
+      "grade": "B",
+      "evidence": "Red Points’ customers include Hugo Boss, Electrolux, Fila, Wahl Clipper, Real Madrid, 100%, and Puma.",
+      "source_url": "https://www.summitpartners.com/news/digital-revenue-recovery-company-red-points-raises-20-million-to-boost-its-global-growth-as-online-fraud-escalates",
+      "confidence": "Verified"
+    },
+    {
+      "name": "FARSÁLI",
+      "domain": "farsali.com",
+      "grade": "B",
+      "evidence": "FARSÁLI removed more than 10,800 online counterfeits in the last year thanks to Red Points",
+      "source_url": "https://www.redpoints.com/case-study/farsali/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Food Huggers",
+      "domain": "foodhuggers.com",
+      "grade": "B",
+      "evidence": "“The Red Points Solution is both transparent and incredibly efficient”",
+      "source_url": "https://www.redpoints.com/case-study/food-huggers/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Fox 40",
+      "domain": "fox40world.com",
+      "grade": "B",
+      "evidence": "Fox 40 is proud to announce our partnership with Red Points.",
+      "source_url": "https://fox40world.com/post/fox-40-partnership-takes-aim-at-counterfeits",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Fresenius",
+      "domain": "fresenius.com",
+      "grade": "B",
+      "evidence": "Trusted by 1,400+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/deepfake-protection/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Havaianas",
+      "domain": "havaianas.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Heineken",
+      "domain": "heineken.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Henkel",
+      "domain": "henkel.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Highwave",
+      "domain": "highwave.com",
+      "grade": "B",
+      "evidence": "“Red Points helped us find a lot of infringers that we could have never even found on our own. They get the actual infringer and are able to talk on our behalf. It’s a life-saver, that we are grateful for”",
+      "source_url": "https://www.redpoints.com/case-study/highwave/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Hilti",
+      "domain": "hilti.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Huda Beauty",
+      "domain": "hudabeauty.com",
+      "grade": "B",
+      "evidence": "Trusted by 1,400+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/deepfake-protection/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Hugo Boss",
+      "domain": "hugoboss.com",
+      "grade": "B",
+      "evidence": "Red Points’ customers include Hugo Boss, Electrolux, Fila, Wahl Clipper, Real Madrid, 100%, and Puma.",
+      "source_url": "https://www.summitpartners.com/news/digital-revenue-recovery-company-red-points-raises-20-million-to-boost-its-global-growth-as-online-fraud-escalates",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Hyperice",
+      "domain": "hyperice.com",
+      "grade": "B",
+      "evidence": "“What the Red Points platform offered us is a solution that is scalable, the ability to hit global markets as well as submitting mass takedowns”",
+      "source_url": "https://www.redpoints.com/case-study/hyperice/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Inter (FC Internazionale Milano)",
+      "domain": "inter.it",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Inter Miami CF",
+      "domain": "intermiamicf.com",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Juventus",
+      "domain": "juventus.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "KAYALI",
+      "domain": "kayali.com",
+      "grade": "B",
+      "evidence": "Trusted by 1,400+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/deepfake-protection/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "KeepCup",
+      "domain": "keepcup.com",
+      "grade": "B",
+      "evidence": "“We’d recommend Red Points to any brand that wants to protect their customers and reputation online”",
+      "source_url": "https://www.redpoints.com/case-study/keepcup/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "LA Galaxy",
+      "domain": "lagalaxy.com",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Lenzing",
+      "domain": "lenzing.com",
+      "grade": "B",
+      "evidence": "1,300+ companies trust Red Points to protect their brands and customers",
+      "source_url": "https://www.redpoints.com/industry/fashion/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Lounge Underwear",
+      "domain": "loungeunderwear.com",
+      "grade": "B",
+      "evidence": "“After a year now, we can’t imagine Lounge without the Red Points’ solution”",
+      "source_url": "https://www.redpoints.com/case-study/lounge/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Lékué",
+      "domain": "lekue.com",
+      "grade": "B",
+      "evidence": "“Since we implemented Red Points, the online sales of the Microwave Cooker have increased by 20% and for our Cheese Maker by 40%. These are objective data.”",
+      "source_url": "https://www.redpoints.com/case-study/lekue/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Major League Soccer",
+      "domain": "mlssoccer.com",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "MaryRuth's",
+      "domain": "maryruthorganics.com",
+      "grade": "B",
+      "evidence": "Trusted by 1,400+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/deepfake-protection/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Mighty Mug",
+      "domain": "themightymug.com",
+      "grade": "B",
+      "evidence": "“I could go on and on about the benefits, but the truth is if you are building a brand, you need to use Red Points”",
+      "source_url": "https://www.redpoints.com/case-study/mighty-mug/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "MOMO",
+      "domain": "momo.com",
+      "grade": "B",
+      "evidence": "“We needed to find a solution to this problem, and that’s why we were looking for a partner like Red Points”",
+      "source_url": "https://www.redpoints.com/case-study/momo/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "New York Red Bulls",
+      "domain": "newyorkredbulls.com",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Oddity Tech",
+      "domain": "oddity.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Opella",
+      "domain": "opella.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Paul Hewitt",
+      "domain": "paul-hewitt.com",
+      "grade": "B",
+      "evidence": "PAUL HEWITT turned to Red Points’ automated brand protection solution and dashboard.",
+      "source_url": "https://www.casestudies.com/company/red-points/case-study/counterfeiters-jeopardized-paul-hewitts-reputation-red-points-proved-theres-no-more-time-for-fakes",
+      "confidence": "Verified"
+    },
+    {
+      "name": "River Plate",
+      "domain": "cariverplate.com.ar",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Saft",
+      "domain": "saftbatteries.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Santa & Cole",
+      "domain": "santacole.com",
+      "grade": "B",
+      "evidence": "“I would recommend Red Points to any company who wants to keep track of their prices around the world”",
+      "source_url": "https://www.redpoints.com/case-study/santa-cole/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SEAT",
+      "domain": "seat.com",
+      "grade": "B",
+      "evidence": "1,300+ companies trust Red Points to protect their brands and customers",
+      "source_url": "https://www.redpoints.com/industry/automotive/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SL Benfica",
+      "domain": "slbenfica.pt",
+      "grade": "B",
+      "evidence": "Trusted by 1,400+ brands of all sizes",
+      "source_url": "https://www.redpoints.com/deepfake-protection/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SMC Corporation",
+      "domain": "smcworld.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Specialized",
+      "domain": "specialized.com",
+      "grade": "B",
+      "evidence": "1,300+ companies trust Red Points to protect their brands and customers",
+      "source_url": "https://www.redpoints.com/industry/sports/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Tatami Fightwear",
+      "domain": "tatamifightwear.com",
+      "grade": "B",
+      "evidence": "The more work we do with Red Points, the more customers know that 98% of all Tatami products online are legitimate.\"",
+      "source_url": "https://www.redpoints.com/case-study/tatami-fightwear/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "TENGA",
+      "domain": "tenga.co.jp",
+      "grade": "B",
+      "evidence": "“Red Points is the solution for all of the companies in our industry that have a problem with counterfeit products and it’s a health product at the end of the day”",
+      "source_url": "https://www.redpoints.com/case-study/tenga/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "The 5TH",
+      "domain": "the5th.co",
+      "grade": "B",
+      "evidence": "How Red Points’ technology helped The 5TH fight fakes online",
+      "source_url": "https://www.redpoints.com/case-study/the-5th/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Tito's Handmade Vodka",
+      "domain": "titosvodka.com",
+      "grade": "B",
+      "evidence": "Real results from 1,400+ brands",
+      "source_url": "https://www.redpoints.com/clients/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Vasco da Gama",
+      "domain": "vasco.com.br",
+      "grade": "B",
+      "evidence": "Trusted by the world’s biggest sports channels",
+      "source_url": "https://www.redpoints.com/game-day-youtube-network/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Venum",
+      "domain": "venum.com",
+      "grade": "B",
+      "evidence": "“Red Points can spot fakes very quickly, and remove them very efficiently as well. So, it just makes sense\"",
+      "source_url": "https://www.redpoints.com/case-study/venum/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "World Padel Tour",
+      "domain": "worldpadeltour.com",
+      "grade": "B",
+      "evidence": "A reliable ally to rely on for the management of our YouTube channel",
+      "source_url": "https://www.redpoints.com/social-video-growth/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "XD Design",
+      "domain": "xd-design.com",
+      "grade": "B",
+      "evidence": "Apart from helping us combat infringements, Red Points has given us insights into the worldwide scope to take our IP strategy to the next level",
+      "source_url": "https://www.redpoints.com/credential-defense/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Condé Nast International",
+      "domain": "condenast.com",
+      "grade": "C",
+      "evidence": "Brands it is working with currently include Next and Conde Nast International.",
+      "source_url": "https://techcrunch.com/2016/09/27/red-points-bags-2-2m-to-help-brands-fight-counterfeiting-and-piracy/",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Hearst",
+      "domain": "hearst.com",
+      "grade": "C",
+      "evidence": "which works with brands such as Universal, Hearst, Foreo and Knockaround",
+      "source_url": "https://siliconrepublic.com/?p=719916",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Next",
+      "domain": "next.co.uk",
+      "grade": "C",
+      "evidence": "Brands it is working with currently include Next and Conde Nast International.",
+      "source_url": "https://techcrunch.com/2016/09/27/red-points-bags-2-2m-to-help-brands-fight-counterfeiting-and-piracy/",
+      "confidence": "Likely"
+    }
+  ],
+  "generated_at": "2026-12-15T04:17:23Z",
+  "company_count": 91
+}
