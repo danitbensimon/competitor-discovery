@@ -1,0 +1,763 @@
+{
+  "competitor": {
+    "name": "MarqVision",
+    "slug": "marqvision",
+    "domain": "marqvision.com"
+  },
+  "companies": [
+    {
+      "name": "Acme de la Vie",
+      "domain": "acmedelavie.com",
+      "grade": "A",
+      "evidence": "\"MarqVision has been a key partner in helping us scale our business without having to worry about competing with counterfeits.\" - Namju Kim, Director of Overseas Sales, Acme de la Vie (also case study + 2021 MOU in eToday)",
+      "source_url": "https://www.marqvision.com/brand-protection/industry/natural-health-products",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Anua (The Founders)",
+      "domain": "anua.com",
+      "grade": "A",
+      "evidence": "\"it has partnered with global brand builder The Founders (co-CEOs Sunhyung Lee and Changju Lee) to provide Marq AI to detect and take action against counterfeits of global beauty brand Anua.\" (also iNews24 coverage)",
+      "source_url": "https://www.marqvision.com/news/marqvision-marq-ai-anua-counterfeit-monitoring",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Atinum Investment",
+      "domain": "atinum.com",
+      "grade": "A",
+      "evidence": "\"After adopting MarqVision, our vague anxiety disappeared and we gained the confidence that we are managing risk in a structured way.\"",
+      "source_url": "https://www.marqvision.com/customers/atinum",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Beyond the Vines",
+      "domain": "beyondthevines.com",
+      "grade": "A",
+      "evidence": "\"Within the first month of partnering with MarqVision, Beyond The Vines earned a major win in protecting their intellectual property against counterfeiters through an offline raid in China\" (also case study /customers/beyond-the-vines and ARR press release)",
+      "source_url": "https://www.marqvision.com/marqlaw/case-studies",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Brand501",
+      "domain": "brand501.com",
+      "grade": "A",
+      "evidence": "\"Since adopting MarqVision, its AI analyzes official and unofficial sellers in detail\" - Distribution Manager, Brand 501 (also named as a price-monitoring user in VentureSquare)",
+      "source_url": "https://www.marqvision.com/brand-protection/industry/network-marketing",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Carpenstreet (ACON)",
+      "domain": "acon3d.com",
+      "grade": "A",
+      "evidence": "\"To foster a healthy creative environment, ACON is collaborating with MARQVISION\" (also VentureSquare partnership announcement)",
+      "source_url": "https://www.marqvision.com/report-a-fake-carpenstreet",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "CASETiFY",
+      "domain": "casetify.com",
+      "grade": "A",
+      "evidence": "\"Key customers include three brands of the LVMH group, as well as Gentle Monster, CASETiFY, MSCHF, Naver Webtoon and Pokémon Korea.\" (also homepage logo)",
+      "source_url": "https://www.marqvision.com/news/marqvision-advances-ai-analytics-to-detect-counterfeit-and-unauthorized-sales",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "CLASS101",
+      "domain": "class101.net",
+      "grade": "A",
+      "evidence": "\"MarqVision has deployed its advanced AI-powered solutions to ensure the safety and integrity of CLASS101's invaluable content.\" (also named as a Marq Content user in MarqVision press release)",
+      "source_url": "https://www.marqvision.com/customers/class101",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Coloring Your Own",
+      "domain": "coloringyourown.com",
+      "grade": "A",
+      "evidence": "\"She found MarqVision through Google and recognized brands she knew on our customer list.\"",
+      "source_url": "https://www.marqvision.com/customers/coloring-your-own",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Denim Tears",
+      "domain": "denimtears.com",
+      "grade": "A",
+      "evidence": "\"After evaluating several options, we chose MarqVision because it offers a modern and effective solution for protecting our brand.\" - Miles Weddle, Director of Strategy and Growth, Denim Tears (also homepage logo)",
+      "source_url": "https://www.marqvision.com/brand-protection/industry/fashion",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "F&F",
+      "domain": "fnf.co.kr",
+      "grade": "A",
+      "evidence": "\"With MarqVision's AI technology, F&F automatically monitors its brands distributed in nine countries.\" (F&F brands MLB and Discovery Expedition also named in MarqVision press; logo on homepage)",
+      "source_url": "https://www.marqvision.com/customers/fnf",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Gentle Monster",
+      "domain": "gentlemonster.com",
+      "grade": "A",
+      "evidence": "\"By constantly expanding its product features based on our needs, MarqVision has become an essential product in protecting long-term brand value.\" - Sohyeon Lee, Head of Financial Planning & Legal, Gentle Monster (also named in several press releases)",
+      "source_url": "https://www.marqvision.com/brand-protection/industry/fashion",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Hollywood Chamber of Commerce",
+      "domain": "hollywoodchamber.net",
+      "grade": "A",
+      "evidence": "\"To confront the growing wave of digital infringement, the Hollywood Chamber of Commerce partnered with MarqVision\" (also on homepage logo band)",
+      "source_url": "https://www.marqvision.com/customers/hollywood-chamber-of-commerce",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Houndsy",
+      "domain": "houndsy.com",
+      "grade": "A",
+      "evidence": "\"Since launching enforcement with MarqVision, Houndsy has successfully enforced against 781 infringing listings\"",
+      "source_url": "https://www.marqvision.com/customers/houndsy",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Lezhin Comics",
+      "domain": "lezhin.com",
+      "grade": "A",
+      "evidence": "\"MarqVision is a must for any entertainment company that wants to protect its customers and reputation online.\" (also named as a key customer in MarqVision Korean press release)",
+      "source_url": "https://www.marqvision.com/customers/lezhin-comics",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Lush",
+      "domain": "lush.com",
+      "grade": "A",
+      "evidence": "\"Recognizing the complexity of the problem, Lush and MarqVision developed a creative, multi-pronged enforcement strategy.\" (also Salesforce Ventures, Korean press and homepage logo)",
+      "source_url": "https://www.marqvision.com/customers/lush",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "LVMH",
+      "domain": "lvmh.com",
+      "grade": "A",
+      "evidence": "\"That’s why leading enterprises like LVMH, Lush, and Miele trust MarqVision to protect their brands globally\" (also TechCrunch, Hankyung and MarqVision press: \"three brands within LVMH group\")",
+      "source_url": "https://salesforceventures.com/perspectives/welcome-marqvision/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Marvis (Marvis Korea)",
+      "domain": "marvis.com",
+      "grade": "A",
+      "evidence": "\"Since we started using MarqVision, our repetitive reporting work has dropped a lot.\"",
+      "source_url": "https://www.marqvision.com/customers/marvis",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "MSCHF",
+      "domain": "mschf.com",
+      "grade": "A",
+      "evidence": "\"If your firm, like many, views legal risk compliance as a cost-center rather than a revenue generator, ask the MarqVision folks about their revenue recovery initiatives.\" - John Belcaster, General Counsel, MSCHF (also case study, logo and multiple press releases)",
+      "source_url": "https://www.marqvision.com/brand-protection/industry/fashion",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Pokémon",
+      "domain": "pokemon.com",
+      "grade": "A",
+      "evidence": "\"its customers — which include fashion labels like Ralph Lauren and Kangol, LVMH, crystal icon Baccarat, as well as media behemoth Pokemon — use MarqVision\" (also homepage logo; Pokémon Korea named as Marq Content user)",
+      "source_url": "https://techcrunch.com/?p=2363952",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Ralph Lauren",
+      "domain": "ralphlauren.com",
+      "grade": "A",
+      "evidence": "\"its customers — which include fashion labels like Ralph Lauren and Kangol, LVMH, crystal icon Baccarat\" (Ralph Lauren Korea also named as a key customer in MarqVision Korean press release)",
+      "source_url": "https://techcrunch.com/?p=2363952",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Rom&nd",
+      "domain": "romand.co.kr",
+      "grade": "A",
+      "evidence": "\"How Rom&nd Became a Global K-Beauty Sensation – And How MarqVision Helped Safeguard Its Success\" (also homepage logo and press naming rom&nd)",
+      "source_url": "https://www.marqvision.com/customers/romand",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "SJ Group (Kangol, Helen Kaminski)",
+      "domain": "sj-group.co.kr",
+      "grade": "A",
+      "evidence": "\"SJ Group, home of fashion brands such as Kangol, in its fifth year with Marq AI: 130,000 enforcement actions against counterfeits and unauthorized sales in total\" (also Hankyung and VentureSquare coverage)",
+      "source_url": "https://www.marqvision.com/news/marqvision-sj-group-brand-ip-protection-results",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Smilegate",
+      "domain": "smilegate.com",
+      "grade": "A",
+      "evidence": "\"Companies including Class101, Smilegate, Pokémon Korea, Toptoon and PTJ Comics now use Marq Content to actively block illegal distribution of their content.\" (also brand report-a-fake portal and homepage logo)",
+      "source_url": "https://www.marqvision.com/news/marqvision-eliminates-32-million-illegal-content-detections-with-marq-content",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Soom Korea",
+      "domain": "dollsoom.com",
+      "grade": "A",
+      "evidence": "\"We are partnering with MarqVision to protect the copyrights of our images and combat the sale of fake products in online marketplaces.\" (also named in MarqVision No More Fake campaign press release)",
+      "source_url": "https://www.marqvision.com/report-a-fake-soom-korea-en",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Surfshark",
+      "domain": "surfshark.com",
+      "grade": "A",
+      "evidence": "\"Before MarqVision, we'd spend way more time reviewing websites, enforcing them, and then waiting for them to be taken down.\"",
+      "source_url": "https://www.marqvision.com/customers/surfshark",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "The Op Games",
+      "domain": "theop.games",
+      "grade": "A",
+      "evidence": "\"With MarqVision, The Op Games reduced counterfeit listings within weeks\"",
+      "source_url": "https://www.marqvision.com/customers/op-games",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Voloco",
+      "domain": "voloco.com",
+      "grade": "A",
+      "evidence": "\"How Voloco Saw a Surge of Android Downloads from Day 1 with MarqVision\"",
+      "source_url": "https://www.marqvision.com/customers/voloco",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Wella",
+      "domain": "wella.com",
+      "grade": "A",
+      "evidence": "\"마크비전은 루이비통모에헤네시(LVMH), 웰라, 러쉬, 파나소닉, 닛산, 세가 등을 고객사로 두고 있다.\" (VentureSquare: MarqVision counts LVMH, Wella, Lush, Panasonic, Nissan, Sega as customers; also homepage logo)",
+      "source_url": "https://www.venturesquare.net/1106570/",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Yonsei Dairy",
+      "domain": "yonseidairy.com",
+      "grade": "A",
+      "evidence": "\"MarqVision is a key partner that laid the foundation for Yonsei Dairy to keep its online distribution stable and in order.\"",
+      "source_url": "https://www.marqvision.com/customers/yonsei-dairy",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "ADER ERROR",
+      "domain": "adererror.com",
+      "grade": "B",
+      "evidence": "\"Brands popular in Korea and abroad, including Matin Kim, MSCHF, ADER ERROR, Discovery Expedition and MLB, use AI company MarqVision’s AI-powered platform\"",
+      "source_url": "https://www.marqvision.com/news/c-commerce-counterfeits-public-private-response",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Allbirds",
+      "domain": "allbirds.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Allbirds products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-allbirds",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Ariat",
+      "domain": "ariat.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Ariat products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-ariat",
+      "confidence": "Verified"
+    },
+    {
+      "name": "AS Beauty",
+      "domain": "asbeauty.com",
+      "grade": "B",
+      "evidence": "\"AS Beauty is committed to ensuring a safe and authentic shopping experience for our customers by eliminating counterfeit products from online marketplaces.\" + \"We partner with MarqVision, a leader in online brand protection\"",
+      "source_url": "https://www.marqvision.com/report-a-fake-as-beauty",
+      "confidence": "Verified"
+    },
+    {
+      "name": "AXIS-Y",
+      "domain": "axis-y.com",
+      "grade": "B",
+      "evidence": "\"We partner with MarqVision, a leader in online brand protection, to identify and remove unauthorized listings.\" (AXIS-Y report-a-fake portal)",
+      "source_url": "https://www.marqvision.com/report-a-fake-axis-y-for-customers",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Baccarat",
+      "domain": "baccarat.com",
+      "grade": "B",
+      "evidence": "\"LVMH, crystal icon Baccarat, as well as media behemoth Pokemon — use MarqVision\"",
+      "source_url": "https://techcrunch.com/?p=2363952",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Barbara O'Neill",
+      "domain": "barbaraoneill.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Barbara O'Neill products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-barbaraoneill",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Bask & Lather",
+      "domain": "baskandlather.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Bask & Lather products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-bask-lather",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Beauty of Joseon",
+      "domain": "beautyofjoseon.com",
+      "grade": "B",
+      "evidence": "\"현재 아누아, 조선미녀, 바이오던스 등의 다수 브랜드가 해당 솔루션을 활용 중이다.\" (Anua, Beauty of Joseon, Biodance use Marq AI)",
+      "source_url": "https://www.marqvision.com/kr/news/beuraendeu-ip-bohowa-hyeonjihwa-maketing-haegsim-jeonryag-gonggae-makeubijeon-k-byuti-beuraendeu-wihan-migug-jincul-seonggong-jeonryag-semina-gaecoe-mic-camgaja-mojib",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Biodance",
+      "domain": "biodance.com",
+      "grade": "B",
+      "evidence": "\"현재 아누아, 조선미녀, 바이오던스 등의 다수 브랜드가 해당 솔루션을 활용 중이다.\" (Anua, Beauty of Joseon, Biodance use Marq AI)",
+      "source_url": "https://www.marqvision.com/kr/news/beuraendeu-ip-bohowa-hyeonjihwa-maketing-haegsim-jeonryag-gonggae-makeubijeon-k-byuti-beuraendeu-wihan-migug-jincul-seonggong-jeonryag-semina-gaecoe-mic-camgaja-mojib",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Black Combat",
+      "domain": "blackcombat.com",
+      "grade": "B",
+      "evidence": "\"BlackCombat is partnering with MarqVision, a leading company in safeguarding intellectual property rights and monitoring copyright infringements\"",
+      "source_url": "https://www.marqvision.com/report-a-fake-blackcombat-en",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Bosch",
+      "domain": "bosch.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Bosch logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Bounce Curl",
+      "domain": "bouncecurl.com",
+      "grade": "B",
+      "evidence": "\"Bounce Curl is committed to ensuring a safe and authentic shopping experience for our customers by eliminating counterfeit products from online marketplaces.\" + \"We partner with MarqVision, a leader in online brand protection\"",
+      "source_url": "https://www.marqvision.com/report-a-fake-bounce-curl",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Breitling",
+      "domain": "breitling.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Breitling logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Carlyn",
+      "domain": "carlyn.co.kr",
+      "grade": "B",
+      "evidence": "\"고객 신고 프로그램은 칼린(Carlyn), 숨코리아, 학산문화사, 스마일게이트 등 현재 마크비전 솔루션을 활용 중인 기존 협업 브랜드도 사용하고 있다.\" (Carlyn named as a brand currently using MarqVision)",
+      "source_url": "https://www.marqvision.com/kr/news/beuraendeuwa-sobija-boho-apjangseonda-makeubijeon-wijosangpum-cadan-kaempein-nomoeo-peikeu-no-more-fake-jinhaeng",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Champion",
+      "domain": "champion.com",
+      "grade": "B",
+      "evidence": "\"winning leading international customers such as LVMH brands, MSCHF, CHAMPION and Beyond The Vines.\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-reaches-krw-13-billion-arr",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Chrome Hearts",
+      "domain": "chromehearts.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Chrome Hearts logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Coloso",
+      "domain": "coloso.global",
+      "grade": "B",
+      "evidence": "\"Coloso is partnering with MarqVision, a leading company in safeguarding intellectual property rights and monitoring copyright infringements\"",
+      "source_url": "https://www.marqvision.com/report-piracy-coloso-en",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Coupang Play",
+      "domain": "coupangplay.com",
+      "grade": "B",
+      "evidence": "\"To keep harm to consumers to a minimum, Coupang Play works with MarqVision to prevent ticket scalping.\"",
+      "source_url": "https://www.marqvision.com/no-more-fraud-coupangplay-en",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Courrèges",
+      "domain": "courreges.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Courrèges logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Darn Tough",
+      "domain": "darntough.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Darn Tough products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-darn-tough",
+      "confidence": "Verified"
+    },
+    {
+      "name": "depound",
+      "domain": "depound.com",
+      "grade": "B",
+      "evidence": "\"such as depound, Gentle Monster, KIRSH and rom&nd, use AI-based monitoring from AI company MarqVision.\"",
+      "source_url": "https://www.marqvision.com/news/brands-respond-to-resellers-and-unauthorized-sales",
+      "confidence": "Verified"
+    },
+    {
+      "name": "FOREO",
+      "domain": "foreo.com",
+      "grade": "B",
+      "evidence": "\"인공지능 기업 마크비전이 스웨덴 뷰티테크 브랜드 포레오(FOREO)와 글로벌 IP 보호 관리 시스템 구축을 위한 업무협약을 체결했다고 21일 밝혔다.\" (eToday: MarqVision signed an IP-protection MOU with FOREO)",
+      "source_url": "https://www.etoday.co.kr/news/view/2174563",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Golf Wang",
+      "domain": "golfwang.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Golf Wang logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "goPure Beauty",
+      "domain": "gopurebeauty.com",
+      "grade": "B",
+      "evidence": "\"GoPure is committed to ensuring a safe and authentic shopping experience for our customers by eliminating counterfeit products from online marketplaces.\" + \"We partner with MarqVision, a leader in online brand protection\"",
+      "source_url": "https://www.marqvision.com/report-a-fake-gopure",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Haksan Culture Co. (Haksan Publishing)",
+      "domain": "haksanpub.co.kr",
+      "grade": "B",
+      "evidence": "\"고객 신고 프로그램은 칼린(Carlyn), 숨코리아, 학산문화사, 스마일게이트 등 현재 마크비전 솔루션을 활용 중인 기존 협업 브랜드도 사용하고 있다.\" (Haksan Culture named as a brand currently using MarqVision)",
+      "source_url": "https://www.marqvision.com/kr/news/beuraendeuwa-sobija-boho-apjangseonda-makeubijeon-wijosangpum-cadan-kaempein-nomoeo-peikeu-no-more-fake-jinhaeng",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Irisbright",
+      "domain": "irisbright.co.kr",
+      "grade": "B",
+      "evidence": "\"현재 쟈뎅, 아이리스브라이트 등 일부 고객사는 브랜드 인텔리전스 에이전트를 도입해\" (VentureSquare: customers Jardin and Irisbright adopted the Brand Intelligence Agent)",
+      "source_url": "https://www.venturesquare.net/1094408/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Jardin",
+      "domain": "jardin.co.kr",
+      "grade": "B",
+      "evidence": "\"현재 쟈뎅, 아이리스브라이트 등 일부 고객사는 브랜드 인텔리전스 에이전트를 도입해\" (VentureSquare: customers Jardin and Irisbright adopted the Brand Intelligence Agent)",
+      "source_url": "https://www.venturesquare.net/1094408/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Joyfolie",
+      "domain": "joyfolie.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Joyfolie products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-joyfolie",
+      "confidence": "Verified"
+    },
+    {
+      "name": "KIRSH",
+      "domain": "kirsh.co.kr",
+      "grade": "B",
+      "evidence": "\"such as depound, Gentle Monster, KIRSH and rom&nd, use AI-based monitoring from AI company MarqVision.\"",
+      "source_url": "https://www.marqvision.com/news/brands-respond-to-resellers-and-unauthorized-sales",
+      "confidence": "Verified"
+    },
+    {
+      "name": "L'Occitane",
+      "domain": "loccitane.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (L'Occitane logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Lashify",
+      "domain": "lashify.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Lashify products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-lashify",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Leica",
+      "domain": "leica-camera.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Leica products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-leica",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Lemaire",
+      "domain": "lemaire.fr",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Lemaire logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Lotte Chilsung",
+      "domain": "lottechilsung.co.kr",
+      "grade": "B",
+      "evidence": "\"Many companies, including Lotte Chilsung, Hangil Trading (the official importer of Villeroy & Boch) and Brand501, were already using the price monitoring service.\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-marq-ai-price-monitoring-update-2025",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Lumistella",
+      "domain": "lumistella.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Lumistella products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-lumistella",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Malbon Golf",
+      "domain": "malbon.com",
+      "grade": "B",
+      "evidence": "\"fast-growing emerging brands in Korea and abroad such as TIRTIR, Anua and Malbon Golf continue to join.\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-reaches-krw-30-billion-arr",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Matin Kim",
+      "domain": "matinkim.com",
+      "grade": "B",
+      "evidence": "\"Brands popular in Korea and abroad, including Matin Kim, MSCHF, ADER ERROR, Discovery Expedition and MLB, use AI company MarqVision’s AI-powered platform\"",
+      "source_url": "https://www.marqvision.com/news/c-commerce-counterfeits-public-private-response",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Mattel",
+      "domain": "mattel.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Mattel products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-mattel",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Miele",
+      "domain": "miele.com",
+      "grade": "B",
+      "evidence": "\"That’s why leading enterprises like LVMH, Lush, and Miele trust MarqVision to protect their brands globally\"",
+      "source_url": "https://salesforceventures.com/perspectives/welcome-marqvision/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "MrBeast (Beast Industries)",
+      "domain": "beastindustries.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious MrBeast products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-mrbeast",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Naver Webtoon",
+      "domain": "webtoons.com",
+      "grade": "B",
+      "evidence": "\"Key customers include three brands of the LVMH group, as well as Gentle Monster, CASETiFY, MSCHF, Naver Webtoon and Pokémon Korea.\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-advances-ai-analytics-to-detect-counterfeit-and-unauthorized-sales",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Nescafé",
+      "domain": "nescafe.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Nescafé logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Nissan",
+      "domain": "nissan-global.com",
+      "grade": "B",
+      "evidence": "\"마크비전은 루이비통모에헤네시(LVMH), 웰라, 러쉬, 파나소닉, 닛산, 세가 등을 고객사로 두고 있다.\" (Nissan named as customer)",
+      "source_url": "https://www.venturesquare.net/1106570/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "OBEY",
+      "domain": "obeyclothing.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious OBEY products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-obey",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Olive Young",
+      "domain": "oliveyoung.co.kr",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Olive Young logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Panasonic",
+      "domain": "panasonic.com",
+      "grade": "B",
+      "evidence": "\"마크비전은 루이비통모에헤네시(LVMH), 웰라, 러쉬, 파나소닉, 닛산, 세가 등을 고객사로 두고 있다.\" (Panasonic named as customer)",
+      "source_url": "https://www.venturesquare.net/1106570/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Parable Entertainment",
+      "domain": "parableentertainment.com",
+      "grade": "B",
+      "evidence": "\"Reports go to the brand and MarqVision, its brand protection partner.\" (Parable Entertainment listed as a participating brand; dedicated page /report-a-fake-parable-entertainment)",
+      "source_url": "https://www.marqvision.com/report-a-fake",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Pottermore",
+      "domain": "pottermore.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Pottermore logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "S.Nature",
+      "domain": "snature.co.kr",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious S.NATURE products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-s-nature",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Sanrio",
+      "domain": "sanrio.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Sanrio logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SEGA",
+      "domain": "sega.com",
+      "grade": "B",
+      "evidence": "\"마크비전은 루이비통모에헤네시(LVMH), 웰라, 러쉬, 파나소닉, 닛산, 세가 등을 고객사로 두고 있다.\" (Sega named as customer)",
+      "source_url": "https://www.venturesquare.net/1106570/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Shinsegae International",
+      "domain": "sikorea.co.kr",
+      "grade": "B",
+      "evidence": "\"Key customers include three brands within LVMH group, MSCHF, Gentle Monster, Ader Error, Shinsegae International and Champion.\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-eliminates-32-million-illegal-content-detections-with-marq-content",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SmithShaper",
+      "domain": "smithshaper.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious SmithShaper products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-smithshaper",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Snap Supplements",
+      "domain": "snapsupplements.com",
+      "grade": "B",
+      "evidence": "\"If you encounter any fake, replica, or suspicious Snap Supplements products online, please report them through this form. MarqVision will address your report promptly.\" (brand report-a-fake portal hosted by MarqVision)",
+      "source_url": "https://www.marqvision.com/report-a-fake-snap-supplements",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Snow Peak",
+      "domain": "snowpeak.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Snow Peak logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Stüssy",
+      "domain": "stussy.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Stüssy logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "T1",
+      "domain": "t1.gg",
+      "grade": "B",
+      "evidence": "\"T1 is committed to ensuring a safe and authentic shopping experience for our customers by eliminating counterfeit products from online marketplaces.\" + \"We partner with MarqVision, a leader in online brand protection\"",
+      "source_url": "https://www.marqvision.com/report-a-fake-t1",
+      "confidence": "Verified"
+    },
+    {
+      "name": "The North Face",
+      "domain": "thenorthface.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (The North Face logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "TIRTIR",
+      "domain": "tirtir.global",
+      "grade": "B",
+      "evidence": "\"fast-growing emerging brands in Korea and abroad such as TIRTIR, Anua and Malbon Golf continue to join.\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-reaches-krw-30-billion-arr",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Toptoon",
+      "domain": "toptoon.com",
+      "grade": "B",
+      "evidence": "\"Companies including Class101, Smilegate, Pokémon Korea, Toptoon and PTJ Comics now use Marq Content\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-eliminates-32-million-illegal-content-detections-with-marq-content",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Upbit (Dunamu)",
+      "domain": "upbit.com",
+      "grade": "B",
+      "evidence": "\"MarqVision offers AI-powered Impersonation Protection, used by leading Korean exchanges such as Dunamu’s Upbit\"",
+      "source_url": "https://www.marqvision.com/news/marqvision-impersonation-protection-service-upbit",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Veja",
+      "domain": "veja-store.com",
+      "grade": "B",
+      "evidence": "\"Trusted by the brands people want most.\" (Veja logo on MarqVision's homepage customer logo band)",
+      "source_url": "https://www.marqvision.com/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Webudding",
+      "domain": "webudding.com",
+      "grade": "B",
+      "evidence": "\"Webudding is partnering with MarqVision, a leading company in safeguarding intellectual property rights and monitoring copyright infringements\"",
+      "source_url": "https://www.marqvision.com/report-piracy-webudding-en",
+      "confidence": "Verified"
+    }
+  ],
+  "generated_at": "2026-12-21T17:30:28Z",
+  "company_count": 94
+}
