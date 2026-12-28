@@ -160,5 +160,11 @@
     "name": "marqvision",
     "domain": "marqvision.com",
     "count": 94
+  },
+  {
+    "slug": "instantly",
+    "name": "instantly",
+    "domain": "instantly.ai",
+    "count": 148
   }
 ]

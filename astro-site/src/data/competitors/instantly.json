@@ -1,0 +1,1195 @@
+{
+  "competitor": {
+    "name": "Instantly",
+    "slug": "instantly",
+    "domain": "instantly.ai"
+  },
+  "companies": [
+    {
+      "name": "Accelerate B2B",
+      "domain": "accelerateb2b.com",
+      "grade": "A",
+      "evidence": "\"Accelerate B2B used Instantly to run targeted cold email sequences across Light House Capital Group’s chosen industry verticals\" (also on accelerateb2b.com: \"Instantly Certified Expert\")",
+      "source_url": "https://instantly.ai/case-studies/light-house-capital-group",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Advanced Client",
+      "domain": "advancedclient.io",
+      "grade": "A",
+      "evidence": "\"Tom Grainger | Instantly Expert\" (also on advancedclient.io: \"Certified Clay and Instantly experts.\")",
+      "source_url": "https://instantly.ai/experts/tom-grainger",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "AutoUp",
+      "domain": "autoup.io",
+      "grade": "A",
+      "evidence": "\"AutoUp adopted Instantly as the core infrastructure behind its outbound email campaigns.\" (also on autoup.io: \"How AutoUp builds and runs outbound on Instantly\")",
+      "source_url": "https://instantly.ai/case-studies/autoup",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "closed:in",
+      "domain": "closedin.io",
+      "grade": "A",
+      "evidence": "\"Max Münstermann | Instantly Expert\" (also on closedin.io: \"ran it on Instantly, and recouped the investment in under 2 months.\")",
+      "source_url": "https://instantly.ai/experts/max-munstermann",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Cold Labs",
+      "domain": "coldlabs.ai",
+      "grade": "A",
+      "evidence": "\"Instantly.ai is the only sequencer we trust.\" (also on coldlabs.ai: \"Instantly Certified Expert\")",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "ColdIQ",
+      "domain": "coldiq.com",
+      "grade": "A",
+      "evidence": "\"and are using Instantly - alongside other great sales tools - to run outbound campaigns\" (also on coldiq.com: \"handles high-volume email delivery with strong deliverability infrastructure.\")",
+      "source_url": "https://instantly.ai/experts/michel-lieben",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Content Marketing Media",
+      "domain": "contentmarketingmedia.org",
+      "grade": "A",
+      "evidence": "\"Instantly has become the backbone of our outbound operations.\" (also on contentmarketingmedia.org: \"Instantly documented how CMM keeps 17,000+ mailboxes healthy across client workspaces\")",
+      "source_url": "https://instantly.ai/case-studies/content-marketing-media",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Frontal",
+      "domain": "frontal.so",
+      "grade": "A",
+      "evidence": "\"Frontal AI | Instantly Expert\" (also on frontal.so: \"they know Instantly inside out\")",
+      "source_url": "https://instantly.ai/experts/frontal-ai",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "frontBrick",
+      "domain": "frontbrick.io",
+      "grade": "A",
+      "evidence": "\"Scalable cold email infrastructure built on Instantly.\" (also on frontbrick.io: \"Platform: Instantly.ai + Clay\")",
+      "source_url": "https://instantly.ai/experts/stan-stojanovic",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Lead Assassin",
+      "domain": "leadassassin.com",
+      "grade": "A",
+      "evidence": "\"Ericson Dalusong | Instantly Expert\" (also on leadassassin.com: \"Using Clay, Instantly.ai, HeyReach, and supporting tools, we built and executed campaigns\")",
+      "source_url": "https://instantly.ai/experts/ericson-dalusong",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Lead Gen Jay",
+      "domain": "leadgenjay.com",
+      "grade": "A",
+      "evidence": "\"Jay Feldman | Instantly Expert\" (also on leadgenjay.com: \"launch campaigns in Instantly\")",
+      "source_url": "https://instantly.ai/experts/jay-feldman",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Lead Printer",
+      "domain": "leadprinter.ai",
+      "grade": "A",
+      "evidence": "\"Lead Printer | Instantly Expert\" (also on leadprinter.ai: \"We got an award for 5000 sales opportunities generated using Instantly.ai!\")",
+      "source_url": "https://instantly.ai/experts/lead-printer",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Lion Development Digital",
+      "domain": "liondev.uk",
+      "grade": "A",
+      "evidence": "\"Lion Development Digital Ltd | Instantly Expert\" (also on liondev.uk: \"WarmInboxes for sending infrastructure and Instantly for email outreach.\")",
+      "source_url": "https://instantly.ai/experts/lion-development-digital-ltd",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Litehouse",
+      "domain": "litehouse.so",
+      "grade": "A",
+      "evidence": "\"Done for you cold outreach systems that use tools like Instantly, Clay and Heyreach\" (also on litehouse.so: \"Instantly Expert\")",
+      "source_url": "https://instantly.ai/experts/james-barrell",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Mad Lead Printer",
+      "domain": "madleadprinter.com",
+      "grade": "A",
+      "evidence": "\"~7000 sales opportunities with Instantly.\" (also on madleadprinter.com: \"Running cold email outreach in Instantly and Smartlead.\")",
+      "source_url": "https://instantly.ai/experts/kirill-timofeev",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Newlead",
+      "domain": "newlead.io",
+      "grade": "A",
+      "evidence": "\"Honestly, our whole business runs on Instantly.\" (also on newlead.io: \"Instantly is the sending platform we use for our own outbound and for the campaigns we run for clients.\")",
+      "source_url": "https://instantly.ai/case-studies/newlead",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Platinum Agency",
+      "domain": "platinumagency.io",
+      "grade": "A",
+      "evidence": "\"Sönke Venjacob | Instantly Expert\" (also on platinumagency.io: \"Instantly.ai, HeyReach & Clay\")",
+      "source_url": "https://instantly.ai/experts/sonke-venjacob",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "ProspectUp",
+      "domain": "prospectup.io",
+      "grade": "A",
+      "evidence": "\"As an Instantly Certified Expert, I focus on crafting custom email infrastructures\" (also on prospectup.io: \"such as Smartlead and Instantly email marketing tools\")",
+      "source_url": "https://instantly.ai/experts/cole-harris",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Prospeqt",
+      "domain": "prospeqt.co",
+      "grade": "A",
+      "evidence": "\"Automated outbound systems built on 130+ data sources and AI using Clay & Instantly.\" (also on prospeqt.co: \"setting up systems with Clay and Instantly\")",
+      "source_url": "https://instantly.ai/experts/balsa-kosic",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Revenue Boost",
+      "domain": "revenueboost.net",
+      "grade": "A",
+      "evidence": "\"Revenue boost | Instantly Expert\" (also on revenueboost.net: \"Our standard tech stack includes: Instantly.ai for cold email sending\")",
+      "source_url": "https://instantly.ai/experts/revenue-boost",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Spring Drive",
+      "domain": "springdrive.co",
+      "grade": "A",
+      "evidence": "\"Mohan Muthoo | Instantly Expert\" (also on springdrive.co: \"Instantly Certified Expert\")",
+      "source_url": "https://instantly.ai/experts/mohan-muthoo",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Tachyonwave",
+      "domain": "tachyonwave.com",
+      "grade": "A",
+      "evidence": "\"Instantly campaign management, and performance optimization.\" (also on tachyonwave.com: \"Set up a 3-touch campaign in Instantly\")",
+      "source_url": "https://instantly.ai/experts/tachyonwave",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "The Demand Department",
+      "domain": "demanddept.com",
+      "grade": "A",
+      "evidence": "\"The Demand Department | Instantly Expert\" (also on demanddept.com: \"with Instantly on the email side and HeyReach\")",
+      "source_url": "https://instantly.ai/experts/the-demand-department",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "ThynkGrowth",
+      "domain": "thynkgrowth.com",
+      "grade": "A",
+      "evidence": "\"a team of GTM Engineers that builds done-for-you outbound systems on Instantly.\" (also on thynkgrowth.com: \"Instantly Solutions Partner\")",
+      "source_url": "https://instantly.ai/experts/thynkgrowth",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Top of Funnel",
+      "domain": "topoffunnel.com",
+      "grade": "A",
+      "evidence": "\"a seven-day Instantly campaign that sent 16,000 emails\" (also on topoffunnel.com: \"Clay, Instantly, and custom agents in one loop\")",
+      "source_url": "https://instantly.ai/experts/brandon-charleson",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "UltB",
+      "domain": "ultb.io",
+      "grade": "A",
+      "evidence": "\"Igor Shapiro | Instantly Expert\" (also on b2b.ultb.io: \"Certified Expert and Official Global Agency Partner of Instantly\")",
+      "source_url": "https://instantly.ai/experts/igor-shapiro",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Understory",
+      "domain": "understoryagency.com",
+      "grade": "A",
+      "evidence": "\"sync paid media/paid search with outbound efforts through Instantly.\" (also on understoryagency.com: \"Instantly, HeyReach and Slack\")",
+      "source_url": "https://instantly.ai/experts/alex-fine",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Vertical GTM",
+      "domain": "verticalgtm.com",
+      "grade": "A",
+      "evidence": "\"With Instantly I can replicate the production of a large sales team for my clients.\" (also on verticalgtm.com: \"Certified Clay & Instantly experts\")",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "Viralnetix",
+      "domain": "viralnetix.com",
+      "grade": "A",
+      "evidence": "\"Danilo Prelevikj | Instantly Expert\" (also on viralnetix.com: \"Clay · Instantly · HeyReach\")",
+      "source_url": "https://instantly.ai/experts/danilo-prelevikj",
+      "confidence": "Verified+"
+    },
+    {
+      "name": "7 Figure Operations",
+      "domain": "7figureoperations.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/7-figure-operations",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Adacta",
+      "domain": "adacta-fintech.com",
+      "grade": "B",
+      "evidence": "\"Clay · Instantly · HeyReach\"",
+      "source_url": "https://viralnetix.com/customers/adacta/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Adesse",
+      "domain": "adesse.co.uk",
+      "grade": "B",
+      "evidence": "\"prospect selection, messaging, Instantly setup, campaign launches, testing and ongoing improvement.\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/adesse",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Adrev Digital",
+      "domain": "adrevdigital.com",
+      "grade": "B",
+      "evidence": "\"We are making sales. So best money ever spent.\"",
+      "source_url": "https://instantly.ai/vip",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Advantive Advisory",
+      "domain": "advantiveadvisory.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/advantive-advisory",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Aella Creative Force",
+      "domain": "aellacreativeforce.com",
+      "grade": "B",
+      "evidence": "\"Instantly became the backbone of our outreach\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Affilial",
+      "domain": "affilial.com",
+      "grade": "B",
+      "evidence": "\"First Instantly certified affiliate agency\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/victor-moen",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Ahrefs",
+      "domain": "ahrefs.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Ahrefs logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Alibaba",
+      "domain": "alibaba.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Alibaba logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Allbound OS",
+      "domain": "allboundos.com",
+      "grade": "B",
+      "evidence": "\"automation workflows across tools like Claude Code, Codex, Clay, Instantly, and more.\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/allbound-os",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Altivo Marketing",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"They are always trying to improve the success of your campaign.\"",
+      "source_url": "https://instantly.ai/vip",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Ari Digital",
+      "domain": "aridigital.agency",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/ari-digital",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Asana",
+      "domain": "asana.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Asana logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Ascendnce",
+      "domain": "ascendnce.com",
+      "grade": "B",
+      "evidence": "\"Complete Done-For-You Instantly configuration\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/ascendnce",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Authbound",
+      "domain": "authbound.com",
+      "grade": "B",
+      "evidence": "\"Instantly nails what most email tools get wrong\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Batch",
+      "domain": "letsbatch.com",
+      "grade": "B",
+      "evidence": "\"Instead of managing Batch’s outreach as one broad campaign, each segment could be measured independently.\"",
+      "source_url": "https://instantly.ai/case-studies/batch",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Bending Spoons",
+      "domain": "bendingspoons.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Bending Spoons logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Brand Digitizer",
+      "domain": "branddigitizer.com",
+      "grade": "B",
+      "evidence": "\"based on customer feedback which is great. Love Instantly!\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "ByteDance",
+      "domain": "bytedance.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (ByteDance logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "CAB Sales Consulting",
+      "domain": "cabsalesconsulting.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/cab-sales-consulting",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Canbury Partners",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"I've used almost every popular email outreach tool available on the market today - Instantly is hands down my favourite of them all\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Clickateam",
+      "domain": "clickateam.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/jose-soto",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Coldfront",
+      "domain": "coldfront.agency",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/coldfront",
+      "confidence": "Verified"
+    },
+    {
+      "name": "CommerceIQ",
+      "domain": "commerceiq.ai",
+      "grade": "B",
+      "evidence": "\"Launch and manage outbound sequences in sending tools such as Amplemarket and Instantly, at a target volume of 3,000 to 5,000 emails per day.\"",
+      "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8231399003",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Condor Leads",
+      "domain": "condorleads.io",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/juan-machado",
+      "confidence": "Verified"
+    },
+    {
+      "name": "DTC Pick and Pack",
+      "domain": "dtcpickandpack.com",
+      "grade": "B",
+      "evidence": "\"Only three months in, we’ve already booked three customers. It’s paid for itself.\"",
+      "source_url": "https://instantly.ai/vip",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Email Outreach Company",
+      "domain": "heyeocworks.com",
+      "grade": "B",
+      "evidence": "\"Instantly centralizes all of our cold emailing so we can focus on generating thousands of opportunities per year for our clients.\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Emaily Zone",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"Instantly comes with easiest and most user friendly interface\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Endorsed AI",
+      "domain": "endorsedai.com",
+      "grade": "B",
+      "evidence": "\"Endorsed AI rebuilt Flare’s outbound program with Instantly as the email execution and reply management platform.\"",
+      "source_url": "https://instantly.ai/case-studies/endorsed-ai",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Feedfortune",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"My only regret is not switching to Instantly earlier.\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Flare",
+      "domain": "withflare.co",
+      "grade": "B",
+      "evidence": "\"Endorsed AI developed and managed the outbound strategy, with Instantly powering its cold email campaigns and reply management.\"",
+      "source_url": "https://instantly.ai/case-studies/endorsed-ai",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Flexport",
+      "domain": "flexport.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Flexport logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Forge Strategy",
+      "domain": "forgestrategy.ca",
+      "grade": "B",
+      "evidence": "\"Instantly gives Forge one place to run cold email across its hospitality clients\"",
+      "source_url": "https://instantly.ai/case-studies/forge-strategy",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Fraudio",
+      "domain": "fraudio.com",
+      "grade": "B",
+      "evidence": "\"Using Clay, HubSpot, Slack, OutboundSync, Instantly, HeyReach, and custom APIs, we created a system\"",
+      "source_url": "https://leadassassin.com/case-studies/fraudio-gtm-engine",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Gen-Zero",
+      "domain": "gen-zero.nl",
+      "grade": "B",
+      "evidence": "\"We built Gen-Zero's entire NL prospecting engine: KVK-anchored data, signal-based segmentation and Instantly infrastructure.\"",
+      "source_url": "https://www.closedin.io/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Grow Surely",
+      "domain": "growsurely.com",
+      "grade": "B",
+      "evidence": "\"Grow Surely used Instantly to build targeted cold email campaigns segmented by supplier type, market, and target profile.\"",
+      "source_url": "https://instantly.ai/case-studies/batch",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Growleady",
+      "domain": "growleady.io",
+      "grade": "B",
+      "evidence": "\"Growleady is an Instantly preferred partner\"",
+      "source_url": "https://www.growleady.io/about",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Heavn Media",
+      "domain": "heavn.media",
+      "grade": "B",
+      "evidence": "\"launching and managing campaigns in Instantly/Smartlead\"",
+      "source_url": "https://community.clay.com/members/prof_O7lqIoU72zJN",
+      "confidence": "Verified"
+    },
+    {
+      "name": "HP",
+      "domain": "hp.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (HP logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Human Performance Mentors",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"After setting up our first Instantly Campaign, we're now getting 2-5 meetings every day\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Intellabel",
+      "domain": "intellabel.com",
+      "grade": "B",
+      "evidence": "\"Instantly VIP took over campaign strategy, targeting, messaging and execution.\"",
+      "source_url": "https://instantly.ai/case-studies/intellabel",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Kale Acquisition",
+      "domain": "kaleacquisition.com",
+      "grade": "B",
+      "evidence": "\"ultimately Instantly has been the most helpful in generating revenue for our clients.\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Kalshi",
+      "domain": "kalshi.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Kalshi logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Kea",
+      "domain": "kea.ai",
+      "grade": "B",
+      "evidence": "\"setting up systems with Clay and Instantly, to targeting the right ICP\"",
+      "source_url": "https://prospeqt.co/case-studies/kea",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Kin Creative",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"Kin Creative's system combined Clay, Instantly, and Meta Ads\"",
+      "source_url": "https://www.advancedclient.io/case-studies/kincreative",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Leadinate",
+      "domain": "leadinate.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/sean-longden",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Leadtree",
+      "domain": "lead-tree.de",
+      "grade": "B",
+      "evidence": "\"We set up the sending side in Instantly & our own LinkedIn Automation tool\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/leadtree-gmbh",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Light House Capital Group",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"Accelerate B2B used Instantly to run targeted cold email sequences across Light House Capital Group’s chosen industry verticals\"",
+      "source_url": "https://instantly.ai/case-studies/light-house-capital-group",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Linear",
+      "domain": "linear.app",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Linear logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Luca",
+      "domain": "luca.se",
+      "grade": "B",
+      "evidence": "\"Instantly, the sending platform, showed a 12.4% reply rate for the period.\"",
+      "source_url": "https://newlead.io/case-studies/luca",
+      "confidence": "Verified"
+    },
+    {
+      "name": "m3ter",
+      "domain": "m3ter.com",
+      "grade": "B",
+      "evidence": "\"We built a signal-led outbound engine on Clay, Instantly, Prospeo, and HubSpot alongside LinkedIn Ads\"",
+      "source_url": "https://www.advancedclient.io/case-studies/m3ter",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Master Closers",
+      "domain": "master-closers.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/pablo-quintana",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Merchant Program Solutions",
+      "domain": "merchantprogramsolutions.com",
+      "grade": "B",
+      "evidence": "\"In our short time frame with Instantly, we have secured deals for our company\"",
+      "source_url": "https://instantly.ai/case-studies/merchant-program-solutions",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Mistertafel",
+      "domain": "mistertafel.nl",
+      "grade": "B",
+      "evidence": "\"A/B tested subject lines, copy angles, and sending schedules using Instantly as the backbone\"",
+      "source_url": "https://www.closedin.io/case-study-mistertafel",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Modash",
+      "domain": "modash.io",
+      "grade": "B",
+      "evidence": "\"The stack: Instantly for email, lemlist for LinkedIn, Clay for enrichment, and Modash’s HubSpot as the record.\"",
+      "source_url": "https://frontal.so/case-studies/modash",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Mpire Solutions",
+      "domain": "mpiresolutions.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/mpire-solutions",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Noon AI",
+      "domain": "noon.ai",
+      "grade": "B",
+      "evidence": "\"Noon uses Instantly for its own customer acquisition, not to run campaigns for clients.\"",
+      "source_url": "https://instantly.ai/case-studies/noon-ai",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Novel",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"Campaigns ran on Instantly.\"",
+      "source_url": "https://frontal.so/case-studies/novel",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Occuspace",
+      "domain": "occuspace.com",
+      "grade": "B",
+      "evidence": "\"Approved messages are automatically synced back to Clay and pushed to Instantly.ai for delivery.\"",
+      "source_url": "https://leadassassin.com/case-studies/occuspace-gtm-automation",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Omnichannel",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"Instantly is the exact email outreach solution that I always wish existed\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "PDMacro",
+      "domain": "pdmacro.com",
+      "grade": "B",
+      "evidence": "\"The two best things about Instantly is that it allows you to send at scale, and the team teaches you how to do it.\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "PeoplesHR",
+      "domain": "peopleshr.com",
+      "grade": "B",
+      "evidence": "\"Using Clay, Instantly.ai, HeyReach, Apify, and supporting tools, we automated list building, outreach, and CRM enrichment\"",
+      "source_url": "https://leadassassin.com/case-studies/peopleshr-ph-expansion",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Perron Marketing Group",
+      "domain": "perronmarketinggroup.com",
+      "grade": "B",
+      "evidence": "\"We started to see success right away and the ROI was quite clear.\"",
+      "source_url": "https://instantly.ai/vip",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Playbook",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"data collection feeding Clay for enrichment and segmentation, with Instantly running the campaigns.\"",
+      "source_url": "https://frontal.so/case-studies/playbook",
+      "confidence": "Verified"
+    },
+    {
+      "name": "ProfitPath Growth Partners",
+      "domain": "profitpathgrowthpartners.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/jack-bricknell",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Prospectr Digital",
+      "domain": "prospectrdigital.com",
+      "grade": "B",
+      "evidence": "\"I have not run into a better end-to-end email system for B-to-B cold outreach and demand generation.\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Provoke",
+      "domain": "provoke.agency",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/richard-mechaly",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Prymatica",
+      "domain": "prymatica.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/nadav-boaz",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Pure Facility Services",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"I’ve gotten my largest client off of Instantly.\"",
+      "source_url": "https://instantly.ai/vip",
+      "confidence": "Verified"
+    },
+    {
+      "name": "QwickStep AI",
+      "domain": "qwickstep.ai",
+      "grade": "B",
+      "evidence": "\"I build and run your entire cold email engine on Instantly\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/qwickstep-ai",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Ramp",
+      "domain": "ramp.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Ramp logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Reach AI",
+      "domain": "usereach.ai",
+      "grade": "B",
+      "evidence": "\"The modern outbound stack is muscle memory. Clay, Smartlead, HeyReach, Apollo, Instantly, and the ops around them.\"",
+      "source_url": "https://gtmjobs.xyz/jobs/founding-gtm-engineer-reach-ai-labs-inc-recveuffylkdtm4xm",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Red Lion Agency",
+      "domain": "redlionagency.com",
+      "grade": "B",
+      "evidence": "\"I run outbound systems on Instantly for founder-led B2B companies selling $10K+ deals.\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/tom-beem",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Rev Ascension",
+      "domain": "revascension.com",
+      "grade": "B",
+      "evidence": "\"I wouldn't trust anyone else but Instantly to deliver the essentials.\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Revolut",
+      "domain": "revolut.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Revolut logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "RFH Partners",
+      "domain": "rfhpartners.com",
+      "grade": "B",
+      "evidence": "\"It’s been truly life changing for RFH Partners.\"",
+      "source_url": "https://instantly.ai/thank-you-demo-booking",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Runware",
+      "domain": "runware.ai",
+      "grade": "B",
+      "evidence": "\"maintain prospecting and outreach workflows with tools such as Clay, Instantly and HeyReach.\"",
+      "source_url": "https://gtmjobs.xyz/jobs/gtm-engineer-runware-reckjqjglqrizlhbh",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SaaS Relaunch",
+      "domain": "saasrelaunch.ca",
+      "grade": "B",
+      "evidence": "\"Clay for enrichment, Instantly for sending, Claude Code and coding agents for building.\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/ali-elshanawi",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SalesGent",
+      "domain": "salesgent.co",
+      "grade": "B",
+      "evidence": "\"Corentin Stephan | Instantly Expert\"",
+      "source_url": "https://instantly.ai/experts/corentin-stephan",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Saulderson Media",
+      "domain": "saulderson.com",
+      "grade": "B",
+      "evidence": "\"Advanced Client built Saulderson Media an outbound engine using Clay, Instantly, and Attio\"",
+      "source_url": "https://www.advancedclient.io/case-studies/saulderson",
+      "confidence": "Verified"
+    },
+    {
+      "name": "ScaleSprint",
+      "domain": "scalesprint.io",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/niclas-neigaard",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SDA Data / BoomScore",
+      "domain": "sdadata.com.au",
+      "grade": "B",
+      "evidence": "\"Lead Gen Jay helped SDA Data and BoomScore build the outbound infrastructure, develop campaign messaging, launch campaigns in Instantly\"",
+      "source_url": "https://leadgenjay.com/results/sda-data-boomscore",
+      "confidence": "Verified"
+    },
+    {
+      "name": "SimplerQMS",
+      "domain": "simplerqms.com",
+      "grade": "B",
+      "evidence": "\"Platform: Instantly.ai + Clay\"",
+      "source_url": "https://www.frontbrick.io/case-studies/simpler-qms",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Siro",
+      "domain": "withsiro.com",
+      "grade": "B",
+      "evidence": "\"Clients retain full ownership of their Instantly accounts, domains, and data\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/will-butler",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Smash Cactus Media",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"booked 100+ calls in 3 months from the outbound system Advanced Client built using Clay and Instantly.\"",
+      "source_url": "https://www.advancedclient.io/case-studies/smashcactusmedia",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Sony",
+      "domain": "sony.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Sony logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Stripe",
+      "domain": "stripe.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Stripe logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Teledyne",
+      "domain": "teledyne.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (Teledyne logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "The Cosine",
+      "domain": "thecosine.com",
+      "grade": "B",
+      "evidence": "\"directly from the outbound system Advanced Client built using Clay, Instantly, and Attio.\"",
+      "source_url": "https://www.advancedclient.io/case-studies/thecosine",
+      "confidence": "Verified"
+    },
+    {
+      "name": "The Pypeline Guy",
+      "domain": "thepypelineguy.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/the-pypeline-guy",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Thincture",
+      "domain": "thincture.com",
+      "grade": "B",
+      "evidence": "\"I've tried a few other email automation tools but Instantly beats all of them in terms of ease of use\"",
+      "source_url": "https://instantly.ai/vip-setup",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Three Red Boxes",
+      "domain": "threeredboxes.com",
+      "grade": "B",
+      "evidence": "\"Instantly gives us the control and visibility to keep clients landing in the inbox at scale.\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Tymely",
+      "domain": "tymely.ai",
+      "grade": "B",
+      "evidence": "\"frontBrick used Instantly to execute cold email sequences across Tymely’s target accounts while tracking engagement throughout the six-month campaign.\"",
+      "source_url": "https://instantly.ai/case-studies/tymely",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Unlimited Viral Ideas",
+      "domain": "",
+      "grade": "B",
+      "evidence": "\"Advanced Client built Unlimited Viral Ideas an outbound system using Clay and Instantly\"",
+      "source_url": "https://www.advancedclient.io/case-studies/unlimitedviralideas",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Upscale B2B",
+      "domain": "upscaleb2b.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/huzaifa-majeed",
+      "confidence": "Verified"
+    },
+    {
+      "name": "VASA Fitness",
+      "domain": "vasafitness.com",
+      "grade": "B",
+      "evidence": "\"We had a handful of closes and clients from those emails.\"",
+      "source_url": "https://instantly.ai/vip",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Vendelux",
+      "domain": "vendelux.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/vendelux",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Verifile",
+      "domain": "verifile.co.uk",
+      "grade": "B",
+      "evidence": "\"The stack included Clay, Instantly, Prospeo, and Attio, configured into a phone-first outbound system for the UK background screening market.\"",
+      "source_url": "https://www.advancedclient.io/case-studies/verifile",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Verzendbazen",
+      "domain": "verzendbazen.nl",
+      "grade": "B",
+      "evidence": "\"Built a complete outbound engine using Clay and Instantly to generate qualified e-commerce leads\"",
+      "source_url": "https://www.closedin.io/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Viberate",
+      "domain": "viberate.com",
+      "grade": "B",
+      "evidence": "\"Clay · Instantly · Apollo · AI Ark · Discolike\"",
+      "source_url": "https://viralnetix.com/customers/viberate/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Video Business Mastery",
+      "domain": "videobusinessmastery.com",
+      "grade": "B",
+      "evidence": "\"it's the reason clients stick with Instantly long term\"",
+      "source_url": "https://instantly.ai/case-studies",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Vision Media",
+      "domain": "visionmediaops.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/vision-media",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Vivin Sales",
+      "domain": "vivinsales.ca",
+      "grade": "B",
+      "evidence": "\"set up the sending accounts and run the campaigns in Instantly.\" (Instantly Experts directory profile)",
+      "source_url": "https://instantly.ai/experts/vivin-sales",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Wing Assistant",
+      "domain": "wingassistant.com",
+      "grade": "B",
+      "evidence": "\"Build scalable campaign systems in Instantly using Apollo data\"",
+      "source_url": "https://jobs.lever.co/getwingapp/66e16781-e778-4cf2-9bb7-5f630eac2cd6",
+      "confidence": "Verified"
+    },
+    {
+      "name": "WolfIQ",
+      "domain": "wolfiq.com.au",
+      "grade": "B",
+      "evidence": "\"Using Clay, Instantly.ai, HeyReach, and supporting tools, we built and executed campaigns\"",
+      "source_url": "https://leadassassin.com/case-studies/wolfiq-outbound-pipeline",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Workflows.io",
+      "domain": "workflows.io",
+      "grade": "B",
+      "evidence": "\"I’ve used it for 3 years to send millions of emails and generate tens of thousands of replies.\"",
+      "source_url": "https://instantly.ai/creators",
+      "confidence": "Verified"
+    },
+    {
+      "name": "X",
+      "domain": "x.com",
+      "grade": "B",
+      "evidence": "\"Used by the world's leading companies\" (X logo shown in this customer logo band on the Instantly homepage)",
+      "source_url": "https://instantly.ai/",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Z.Media",
+      "domain": "z.media",
+      "grade": "B",
+      "evidence": "\"Z.Media's continuous outbound engine runs on Clay and Instantly\"",
+      "source_url": "https://www.advancedclient.io/case-studies/z-media",
+      "confidence": "Verified"
+    },
+    {
+      "name": "Zotex Media",
+      "domain": "zotexmedia.com",
+      "grade": "B",
+      "evidence": "\"Instantly Expert\" (listed in the Instantly Experts directory; Instantly requires listed partners to have \"an active paid plan, at least one live client account\")",
+      "source_url": "https://instantly.ai/experts/zotex-media",
+      "confidence": "Verified"
+    },
+    {
+      "name": "10Decoders",
+      "domain": "10decoders.com",
+      "grade": "C",
+      "evidence": "\"10Decoders | Professional Services | 150 | $5M | India | Instantly.ai | Instantly.ai | Sales Automation | 2025\" (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "3 Phase Marketing",
+      "domain": "3phasemarketing.com.au",
+      "grade": "C",
+      "evidence": "\"3 Phase Marketing | Professional Services | 30 | $3M | Australia | Instantly.ai | Instantly.ai | Sales Automation | 2024\" (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "7Span",
+      "domain": "7span.com",
+      "grade": "C",
+      "evidence": "\"7Span Internet | Professional Services | 250 | $40M | India | Instantly.ai | Instantly.ai | Sales Automation | 2024\" (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "8 Views",
+      "domain": "8views.com",
+      "grade": "C",
+      "evidence": "\"8 Views | Professional Services | 10 | $1M | India | Instantly.ai | Instantly.ai | Sales Automation | 2024\" (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Abacus Logistics",
+      "domain": "",
+      "grade": "C",
+      "evidence": "\"Abacus Logistics United States | Distribution | 150 | $25M | United States | Instantly.ai | Instantly.ai | Sales Automation | 2024\" (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Brain Station 23",
+      "domain": "brainstation-23.com",
+      "grade": "C",
+      "evidence": "\"Companies using Instantly.ai for Sales Automation include\" Brain Station 23 (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Dorle Controls",
+      "domain": "",
+      "grade": "C",
+      "evidence": "\"Companies using Instantly.ai for Sales Automation include\" Dorle Controls (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Miracle Software",
+      "domain": "",
+      "grade": "C",
+      "evidence": "\"Companies using Instantly.ai for Sales Automation include\" Miracle Software (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Numeta Capital",
+      "domain": "numetacapital.com",
+      "grade": "C",
+      "evidence": "\"Companies using Instantly.ai for Sales Automation include\" Numeta Capital (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    },
+    {
+      "name": "Samsic UK",
+      "domain": "samsic.uk",
+      "grade": "C",
+      "evidence": "\"Companies using Instantly.ai for Sales Automation include\" Samsic UK (Apps Run The World technographic database)",
+      "source_url": "https://www.appsruntheworld.com/customers-database/products/view/instantly-ai",
+      "confidence": "Likely"
+    }
+  ],
+  "generated_at": "2026-12-28T18:32:58Z",
+  "company_count": 148
+}
